@@ -1,10 +1,12 @@
-# Project Overview
+# ⚽ Project Overview
 
-## Project Name
-Football Booking App
+## Project Name: BallMate
 
-## Slogan
-Book your next match in minutes.
+## Slogan: “Book fast – Play now!”
 
-## Purpose & Goals
-Provide a mobile first experience that lets amateur teams and field owners coordinate pitch reservations, payments, and match logistics in one place.
+## 🎯 Purpose and Project Goals:
+BallMate is a mobile application that helps amateur football players easily discover, compare, and book football pitches across Vietnam.
+🚀 Digitalize the booking process: Allow users to find and book pitches quickly with just a few taps.
+📱 Support pitch owners: Provide a convenient management system for pitches, booking schedules, and customers.
+👥 Connect the amateur football community: Bring teams together, enable match organization, and encourage sharing the passion for football.
+💳 Enhance transparency and convenience: Offer real-time pitch availability, secure payments, and a trustworthy review system.
