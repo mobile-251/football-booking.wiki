@@ -31,9 +31,9 @@ Increase booking rates without adding extra administrative work.
 
 # 💡 Gaps & Opportunities
 
-## Despite the rise of booking apps in Vietnam, no existing platform fully integrates both player and venue needs within a single ecosystem. Most current solutions focus heavily on either the user-side booking flow or venue management — but rarely bridge the two worlds.
+Despite the rise of booking apps in Vietnam, no existing platform fully integrates both player and venue needs within a single ecosystem. Most current solutions focus heavily on either the user-side booking flow or venue management — but rarely bridge the two worlds.
 
-## There is a clear opportunity to build a localized all-in-one platform that unites both sides by combining:
+There is a clear opportunity to build a localized all-in-one platform that unites both sides by combining:
 
 📅 Live pitch inventory with real-time schedules and transparent pricing.
 
@@ -43,7 +43,7 @@ Increase booking rates without adding extra administrative work.
 
 🌍 Vision & Expansion
 
-## By merging these two perspectives, the platform can create a powerful network effect — where players find pitches faster, and venue owners enjoy greater visibility and optimized utilization.
+By merging these two perspectives, the platform can create a powerful network effect — where players find pitches faster, and venue owners enjoy greater visibility and optimized utilization.
 
 📍 In the short term, the product will focus on serving the local community in Hố Nai Ward, establishing a strong foundation of active users and trusted venues.
 🚀 In the long run, the platform aims to expand nationwide, becoming Vietnam’s go-to football booking solution for the growing amateur sports ecosystem.
