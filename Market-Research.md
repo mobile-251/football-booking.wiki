@@ -3,7 +3,7 @@
 ## Comparable Products (>=5)
 | # | Product | Link | Key Features | Notes |
 |---|---------|------|--------------|-------|
-| 1 | SanBong Totti | https://sanbongtotti.vn/book-pitch/book/ | Booking system for Totti Stadiums, allowing users to view available slots, select time ranges, and confirm reservations directly through the website | Limited to Totti’s own stadium network, meaning not all areas have available fields. Specifically, the UX is problematic: when selecting a start time, the system doesn’t automatically filter out end times that are earlier than the start. Moreover, when choosing 5:00 AM, the system requires starting from 5:30 AM, yet it doesn’t allow users to directly select “5:30” as the starting time option.
+| 1 | SanBong Totti | https://sanbongtotti.vn/book-pitch/book/ | Booking system for Totti Stadiums, allowing users to view available slots, select time ranges, and confirm reservations directly through the website. | Limited to Totti’s own stadium network, meaning not all areas have available fields. Specifically, the UX is problematic: when selecting a start time, the system doesn’t automatically filter out end times that are earlier than the start. Moreover, when choosing 5:00 AM, the system requires starting from 5:30 AM, yet it doesn’t allow users to directly select “5:30” as the starting time option.
 
 
 ## Insights & Gaps
