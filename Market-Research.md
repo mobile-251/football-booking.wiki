@@ -46,4 +46,5 @@ There is a clear opportunity to build a localized all-in-one platform that unite
 By merging these two perspectives, the platform can create a powerful network effect — where players find pitches faster, and venue owners enjoy greater visibility and optimized utilization.
 
 📍 In the short term, the product will focus on serving the local community in Hố Nai Ward, establishing a strong foundation of active users and trusted venues.
+
 🚀 In the long run, the platform aims to expand nationwide, becoming Vietnam’s go-to football booking solution for the growing amateur sports ecosystem.
