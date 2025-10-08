@@ -1,6 +1,6 @@
 # ⚽ Project Overview
 
-## 🔥 Project Name: BallMate
+## 🔥 Project Name: **BallMate**
 
 ## ⚡ Slogan: “Book fast – Play now!”
 
