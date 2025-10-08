@@ -5,7 +5,7 @@
 ## Slogan: “Book fast – Play now!”
 
 ## 🎯 Purpose and Project Goals:
-BallMate is a mobile application that helps amateur football players easily discover, compare, and book football pitches across Vietnam.
+BallMate is a mobile application that helps amateur football players in Ward Hố Nai easily discover, compare, and book nearby football pitches.
 
 🚀 Digitalize the booking process: Allow users to find and book pitches quickly with just a few taps.
 
