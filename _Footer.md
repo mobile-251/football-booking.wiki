@@ -1,1 +1,1 @@
-HCMUT - CSE - Assignment mobile development
+HCMUT - CSE - Mobile Application Development.
