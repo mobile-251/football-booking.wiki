@@ -10,14 +10,14 @@
 | 5 | **TheGioiTheThao** | [thegioithethao.vn/san-the-thao](https://thegioithethao.vn/san-the-thao) | A multi-sport platform that supports **field booking**, **finding opponents**, and **searching for venues by area**, including football and other sports. | Similar to other platforms, it **has not updated administrative boundaries** after provincial and district mergers. It also **does not support referee booking**. The search filter for price ranges only includes options like *500K–1M VND, 1M–2M VND, 2M–3M VND, and 3M–4M VND*, while most football pitches in Vietnam typically cost **around 300K–400K**, making the filter less practical. **Does not provide referee booking services.** |
 
 
-🧩 Insights & Gaps
-⚽ Insight 1 — Player Perspective
+# 🧩 Insights
+## ⚽ Insight 1 — Player Perspective
 
 Amateur football players highly value real-time pitch availability, transparent pricing, and a frictionless booking experience.
 Most users want to instantly check available slots without having to call venue managers or rely on outdated schedules.
 A fast checkout process and clear payment options are key to maintaining trust and convenience — especially for players who book last-minute or during peak hours.
 
-🏟️ Insight 2 — Venue Owner Perspective
+## 🏟️ Insight 2 — Venue Owner Perspective
 
 Pitch and venue owners often struggle to manage occupancy efficiently and keep schedules up to date.
 Many still rely on manual tools such as spreadsheets or messaging apps, which lead to double bookings and confusion.
@@ -29,12 +29,11 @@ Simplify customer communication and management.
 
 Increase booking rates without adding extra administrative work.
 
-💡 Gaps & Opportunities
+# 💡 Gaps & Opportunities
 
-Despite the rise of booking apps in Vietnam, no existing platform fully integrates both player and venue needs within a single ecosystem.
-Most current solutions focus heavily on either the user-side booking flow or venue management — but rarely bridge the two worlds.
+## Despite the rise of booking apps in Vietnam, no existing platform fully integrates both player and venue needs within a single ecosystem. Most current solutions focus heavily on either the user-side booking flow or venue management — but rarely bridge the two worlds.
 
-There is a clear opportunity to build a localized all-in-one platform that unites both sides by combining:
+## There is a clear opportunity to build a localized all-in-one platform that unites both sides by combining:
 
 📅 Live pitch inventory with real-time schedules and transparent pricing.
 
@@ -44,7 +43,7 @@ There is a clear opportunity to build a localized all-in-one platform that unite
 
 🌍 Vision & Expansion
 
-By merging these two perspectives, the platform can create a powerful network effect — where players find pitches faster, and venue owners enjoy greater visibility and optimized utilization.
+## By merging these two perspectives, the platform can create a powerful network effect — where players find pitches faster, and venue owners enjoy greater visibility and optimized utilization.
 
 📍 In the short term, the product will focus on serving the local community in Hố Nai Ward, establishing a strong foundation of active users and trusted venues.
 🚀 In the long run, the platform aims to expand nationwide, becoming Vietnam’s go-to football booking solution for the growing amateur sports ecosystem.
