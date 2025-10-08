@@ -1,8 +1,7 @@
 # ⚽ Project Overview
 
 ## 🔥 Project Name: **BallMate**
-
-## ⚡ Slogan: “Book fast – Play now!”
+> ⚡ Slogan: “Book fast – Play now!”
 
 ## 🎯 Purpose and Project Goals:
 BallMate is a mobile application that helps amateur football players in Ward Hố Nai easily discover, compare, and book nearby football pitches.
