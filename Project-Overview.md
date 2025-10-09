@@ -1,9 +1,9 @@
-#⚽ Tổng quan dự án
+# ⚽ Tổng quan dự án
 
-##🔥 Tên dự án: BallMate
+## 🔥 Tên dự án: BallMate
 >⚡ Slogan: “Đặt sân nhanh chóng, chơi BÓNG hết mình!”
 
-##🎯 Mục tiêu và định hướng dự án
+## 🎯 Mục tiêu và định hướng dự án
 
 BallMate là ứng dụng di động giúp người chơi bóng đá phong trào tại phường Hố Nai dễ dàng tìm kiếm, so sánh và đặt sân bóng gần nhất chỉ trong vài thao tác.
 
