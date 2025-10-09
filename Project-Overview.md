@@ -1,7 +1,7 @@
 # ⚽ Tổng quan dự án
 
 ## 🔥 Tên dự án: BallMate
->⚡ Slogan: “Đặt sân nhanh chóng, chơi BÓNG hết mình!”
+>⚡ Slogan: “Đặt sân nhanh chóng, chơi **BÓNG** hết mình!”
 
 ## 🎯 Mục tiêu và định hướng dự án
 
