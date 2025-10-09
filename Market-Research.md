@@ -9,40 +9,41 @@
 | 5 | Sân Bóng Totti | https://sanbongtotti.vn/book-pitch/book/ | • Hệ thống đặt sân cho chuỗi sân bóng Totti. <br>• Cho phép người dùng xem các khung giờ trống. <br>• Chọn khoảng thời gian và xác nhận đặt sân trực tiếp trên website. | Chỉ giới hạn trong mạng lưới sân của Totti, nên không phải khu vực nào cũng có sân trống. Trải nghiệm người dùng còn bất tiện: khi chọn giờ bắt đầu, hệ thống không tự động lọc các giờ kết thúc sớm hơn giờ bắt đầu. Ngoài ra, khi chọn 5:00 sáng, hệ thống yêu cầu bắt đầu từ 5:30 sáng nhưng lại không cho phép người dùng chọn trực tiếp “5:30” làm giờ bắt đầu. Không cung cấp dịch vụ đặt trọng tài. |
 
 # 🧩 Insights
-## ⚽ Insight 1 — Player Perspective
+## ⚽ Insight 1 — Góc nhìn người chơi
 
-Amateur football players highly value real-time pitch availability, transparent pricing, and a frictionless booking experience.
-Most users want to instantly check available slots without having to call venue managers or rely on outdated schedules.
-A fast checkout process and clear payment options are key to maintaining trust and convenience — especially for players who book last-minute or during peak hours.
+Người chơi bóng đá phong trào rất coi trọng việc hiển thị thời gian trống theo thời gian thực, giá thuê minh bạch, và trải nghiệm đặt sân mượt mà.
+Phần lớn người dùng mong muốn xem ngay khung giờ trống mà không cần gọi cho quản lý sân hay dựa vào lịch thủ công lỗi thời.
+Quy trình thanh toán nhanh chóng và rõ ràng là yếu tố quan trọng giúp duy trì niềm tin và sự tiện lợi, đặc biệt đối với những người đặt sân gấp hoặc trong khung giờ cao điểm.
 
-## 🏟️ Insight 2 — Venue Owner Perspective
+## 🏟️ Insight 2 — Góc nhìn chủ sân
 
-Pitch and venue owners often struggle to manage occupancy efficiently and keep schedules up to date.
-Many still rely on manual tools such as spreadsheets or messaging apps, which lead to double bookings and confusion.
-They are actively looking for automation tools that help:
+Các chủ sân bóng thường gặp khó khăn trong việc quản lý lịch hoạt động hiệu quả và cập nhật tình trạng sân kịp thời.
+Nhiều người vẫn sử dụng công cụ thủ công như bảng tính Excel hoặc tin nhắn, dẫn đến trùng lịch và thiếu đồng bộ.
+Họ đang tìm kiếm các công cụ tự động hóa giúp:
 
-Optimize field usage and reduce idle hours.
+⚙️ Tối ưu hóa việc sử dụng sân, giảm thời gian sân trống.
 
-Simplify customer communication and management.
+💬 Đơn giản hóa giao tiếp và quản lý khách hàng.
 
-Increase booking rates without adding extra administrative work.
+📈 Tăng tỷ lệ đặt sân mà không cần thêm nhiều công việc hành chính.
 
-# 💡 Gaps & Opportunities
+# 💡 Khoảng trống & Cơ hội
 
-Despite the rise of booking apps in Vietnam, no existing platform fully integrates both player and venue needs within a single ecosystem. Most current solutions focus heavily on either the user-side booking flow or venue management — but rarely bridge the two worlds.
+Mặc dù thị trường Việt Nam đã có nhiều ứng dụng đặt sân, chưa nền tảng nào thực sự kết nối toàn diện cả hai phía — người chơi và chủ sân.
+Hầu hết các giải pháp hiện nay chỉ tập trung vào trải nghiệm người dùng hoặc công cụ quản lý sân, hiếm khi kết hợp cả hai trong cùng một hệ sinh thái.
 
-There is a clear opportunity to build a localized all-in-one platform that unites both sides by combining:
+👉 Đây chính là cơ hội rõ ràng để xây dựng một nền tảng “tất cả trong một” (all-in-one), kết hợp:
 
-📅 Live pitch inventory with real-time schedules and transparent pricing.
+📅 Lịch sân trực tiếp với giá thuê minh bạch và cập nhật theo thời gian thực.
 
-🤝 Team coordination & opponent-matching for casual and competitive players.
+🤝 Tính năng ghép đội và tìm đối thủ cho người chơi phong trào hoặc thi đấu giao hữu.
 
-📊 Integrated venue management tools for tracking reservations, payments, and customer insights.
+📊 Công cụ quản lý sân tích hợp: theo dõi đặt chỗ, thanh toán và dữ liệu khách hàng.
 
-🌍 Vision & Expansion
+🌍 Tầm nhìn & Mở rộng
 
-By merging these two perspectives, the platform can create a powerful network effect — where players find pitches faster, and venue owners enjoy greater visibility and optimized utilization.
+Bằng cách kết hợp hai góc nhìn này, nền tảng có thể tạo ra hiệu ứng mạng lưới mạnh mẽ. Người chơi tìm sân nhanh hơn, còn chủ sân tăng khả năng hiển thị và hiệu suất khai thác.
 
-📍 In the short term, the product will focus on serving the local community in Hố Nai Ward, establishing a strong foundation of active users and trusted venues.
+📍 Ngắn hạn: Tập trung phục vụ cộng đồng địa phương tại phường Hố Nai, xây dựng nền tảng người dùng tích cực và hệ thống sân uy tín.
 
-🚀 In the long run, the platform aims to expand nationwide, becoming Vietnam’s go-to football booking solution for the growing amateur sports ecosystem.
+🚀 Dài hạn: Mở rộng toàn quốc, hướng tới trở thành nền tảng đặt sân bóng hàng đầu Việt Nam, phục vụ hệ sinh thái thể thao phong trào đang ngày càng phát triển.
