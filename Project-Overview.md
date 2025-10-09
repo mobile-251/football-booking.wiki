@@ -1,15 +1,17 @@
-# ⚽ Project Overview
+#⚽ Tổng quan dự án
 
-## 🔥 Project Name: **BallMate**
-> ⚡ Slogan: “Book fast – Play now!”
+##🔥 Tên dự án: BallMate
 
-## 🎯 Purpose and Project Goals:
-BallMate is a mobile application that helps amateur football players in Ward Hố Nai easily discover, compare, and book nearby football pitches.
+⚡ Slogan: “Đặt sân nhanh chóng, chơi BÓNG hết mình!”
 
-🚀 Digitalize the booking process: Allow users to find and book pitches quickly with just a few taps.
+##🎯 Mục tiêu và định hướng dự án
 
-📱 Support pitch owners: Provide a convenient management system for pitches, booking schedules, and customers.
+BallMate là ứng dụng di động giúp người chơi bóng đá phong trào tại phường Hố Nai dễ dàng tìm kiếm, so sánh và đặt sân bóng gần nhất chỉ trong vài thao tác.
 
-👥 Connect the amateur football community: Bring teams together, enable match organization, and encourage sharing the passion for football.
+🚀 Số hóa quy trình đặt sân: Cho phép người dùng tìm và đặt sân nhanh chóng, không cần gọi điện hay chờ xác nhận thủ công.
 
-💳 Enhance transparency and convenience: Offer real-time pitch availability, secure payments, and a trustworthy review system.
+📱 Hỗ trợ chủ sân: Cung cấp hệ thống quản lý tiện lợi cho việc theo dõi lịch đặt sân, khách hàng và doanh thu.
+
+👥 Kết nối cộng đồng bóng đá phong trào: Giúp người chơi tìm đối thủ, tổ chức trận đấu, và chia sẻ niềm đam mê với trái bóng tròn.
+
+💳 Tăng tính minh bạch và tiện lợi: Cập nhật thời gian trống của sân theo thời gian thực, hỗ trợ thanh toán an toàn, và có hệ thống đánh giá tin cậy từ người dùng.
