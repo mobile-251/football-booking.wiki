@@ -177,13 +177,15 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ef197b3a-2c78-4def-a932-b368c07077e1" alt="Ảnh minh chứng Thế Giới Thể Thao"><br>
-  <em>Hình 12. Tính năng tìm kiếm sân bóng theo vị trí.</em>
+  <img src="https://github.com/user-attachments/assets/ef197b3a-2c78-4def-a932-b368c07077e1" alt="Ảnh minh chứng Thế Giới Thể Thao" width="400"><br>
+  <em><strong>Hình 12.</strong> Tính năng tìm kiếm sân bóng theo vị trí.</em><br>
+  <small><em>Ghi chú: Chưa thực hiện sáp nhập tỉnh thành.</em></small>
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/54748d9e-5874-4515-b4d4-1f1331a76411" alt="Ảnh minh chứng Thế Giới Thể Thao"><br>
-  <em>Hình 13. Tính năng tìm sân bóng theo giá tiền.</em>
+  <img src="https://github.com/user-attachments/assets/54748d9e-5874-4515-b4d4-1f1331a76411" alt="Ảnh minh chứng Thế Giới Thể Thao" width="400"><br>
+  <em><strong>Hình 13.</strong> Tính năng tìm sân bóng theo giá tiền.</em><br>
+  <small><em>Ghi chú: Chỉ cho tìm theo các sân với giá tiền &gt; 500 trong khi các sân phần lớn có giá từ 300 - 400.</em></small>
 </p>
 
 <p align="center">
