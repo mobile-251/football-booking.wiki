@@ -63,7 +63,10 @@ Khảo sát gồm **166 mẫu hợp lệ**, tập trung vào hành vi đặt sâ
   <em>Hình 6: Điểm quan trọng của từng tính năng</em>
 </p>
 
-<p align="center"> <img src="https://github.com/user-attachments/assets/6f24554e-00d2-46a0-8b97-406ab81ddfa9" width="400"><br> <em><strong>Hình 7.</strong> Thứ tự quan trọng của các tính năng</em> </p>
+<p align="center"> 
+<img src="images/4.Tinh-nang_Thu-tu-quan-trong.png><br> 
+<em><strong>Hình 7.</strong> Thứ tự quan trọng của các tính năng</em> 
+</p>
 
 <p align="center">
   <img src="images/4.Tinh-nang_mong-muon.png"><br>
