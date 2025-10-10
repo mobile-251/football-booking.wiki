@@ -1,4 +1,141 @@
-# Nghiên cứu thị trường 
+﻿# Nghiên cứu thị trường
+## Khảo sát
+
+### Phân tích chi tiết khảo sát người dùng
+
+#### I. Tổng quan khảo sát
+
+Khảo sát gồm **166 mẫu hợp lệ**, tập trung vào hành vi đặt sân bóng đá và kỳ vọng đối với ứng dụng đặt sân online. Các nhóm câu hỏi chính bao gồm: nhân khẩu học, hành vi đặt sân, khó khăn trong quy trình hiện tại, mức độ quan trọng của các tính năng, và kỳ vọng về sản phẩm.
+
+#### II. Phân tích hành vi người dùng
+
+1. **Độ tuổi và tần suất chơi:**
+   Nhóm tuổi chủ yếu nằm trong khoảng **18–30 tuổi**, tương ứng với nhóm có tần suất chơi cao (từ 2–4 lần/tuần). Đây là đối tượng năng động, có thói quen sử dụng smartphone thường xuyên — phù hợp cho ứng dụng đặt sân online.
+
+2. **Vai trò và cách đặt sân:**
+<figure>
+  <img src="images/2.Hanh-vi_Vai-tro.png">
+  <figcaption>Hình 1: Vai trò</figcaption>
+</figure>
+<figure>
+  <img src="images/2.Hanh-vi_Hinh-thuc-dat-san.png">
+  <figcaption>Hình 2: Cách đặt sân</figcaption>
+</figure>
+
+   Phần lớn người tham gia đóng vai trò **"người chơi" hoặc "người đặt sân cho đội"**.
+   Hình thức đặt sân phổ biến nhất hiện nay là **liên hệ trực tiếp** hoặc **thông qua bạn bè**, cho thấy thị trường còn thiếu nền tảng trung gian đáng tin cậy.
+
+3. **Thời điểm đặt sân:**
+<figure>
+  <img src="images/2.Hanh-vi_Hinh-thuc-dat-san.png">
+  <figcaption>Hình 3: Thời điểm đặt sân</figcaption>
+</figure>
+   Đa số người dùng **đặt sân trong khoảng 3–7 ngày trước trận**. Điều này thể hiện nhu cầu dự báo lịch và khả năng điều chỉnh linh hoạt, là cơ hội để app cung cấp tính năng **"xem lịch trống theo thời gian thực"** hoặc **"đổi/hủy nhanh"**.
+
+#### III. Khó khăn và trải nghiệm hiện tại
+
+1. **Khó khăn chính:**
+<figure>
+  <img src="images/3.Kho-khan_pareto.png">
+  <figcaption>Hình 4: Tỷ trọng và mức ảnh hưởng của các khó khăn trong đặt sân</figcaption>
+</figure>
+<figure>
+  <img src="images/3.Kho-khan_khong-hai-long.png">
+  <figcaption>Hình 5: Trải nghiệm không hài lòng khi đặt </figcaption>
+</figure>
+   Các vấn đề thường gặp gồm:
+
+   * **Giá sân không minh bạch hoặc thay đổi theo khung giờ.**
+   * **Khó tìm sân trống hoặc bị trùng lịch.**
+   * **Liên hệ chủ sân chậm hoặc không phản hồi.**
+   * **Thiếu chính sách hủy/hoàn tiền rõ ràng.**
+
+2. **Trải nghiệm tiêu cực:**
+   Phân tích từ khóa tự do cho thấy các cụm "trùng lịch", "chủ sân không phản hồi", "thanh toán rắc rối" xuất hiện với tần suất cao. Đây là các điểm nghẽn chính trong hành trình người dùng cần được giải quyết trong giai đoạn MVP.
+
+#### IV. Mức độ quan trọng của các tính năng
+<figure>
+  <img src="images/4.Tinh-nang_Do-quan-trong.png">
+  <figcaption>Hình 6: Điểm quan trọng của từng tính năng</figcaption>
+</figure>
+<figure>
+  <img src="images/4.Tinh-nang_Do-quan-trong-by-fea.png">
+  <figcaption>Hình 7: Thứ tự quan trọng của các tính năng</figcaption>
+</figure>
+<figure>
+  <img src="images/4.Tinh-nang_mong-muon.png">
+  <figcaption>Hình 8: Tính năng mong muốn có trong ứng dụng đặt sân</figcaption>
+</figure>
+
+Người dùng đánh giá cao nhất các tính năng **giúp việc đặt sân trở nên nhanh, minh bạch và thuận tiện**. Dữ liệu cho thấy các tính năng liên quan đến **lịch đặt sân, vị trí sân và thanh toán** chiếm tỷ lệ **Top2Box (mức 4–5)** cao nhất, đồng thời cũng xuất hiện thường xuyên nhất trong câu hỏi mở về “tính năng mong muốn”.
+
+| **Tính năng**                                                          | **Ý nghĩa hành vi**                                                             | **Nhận định và ưu tiên phát triển**                                                                                               |
+| ---------------------------------------------------------------------- | ------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| **Đặt sân theo khung giờ có sẵn / Xem lịch trống theo thời gian thực** | Giúp người chơi dễ dàng xem sân trống, tránh trùng lịch, giảm thời gian liên hệ | **Cốt lõi (Must-have)** — là yếu tố được đánh giá cao nhất cả về điểm trung bình (~4.4) lẫn tần suất chọn (trên 75%)              |
+| **Thanh toán online an toàn**                                          | Tạo sự tin cậy và tiện lợi trong quá trình giữ sân                              | **Bắt buộc (Must-have)** — thuộc nhóm tính năng nền tảng, được hơn 70% người dùng đánh giá là quan trọng hoặc rất quan trọng      |
+| **Tìm sân gần vị trí hiện tại**                                        | Hỗ trợ người dùng linh hoạt khi di chuyển, tìm sân nhanh theo khu vực           | **Quan trọng (Experience enhancer)** — mang lại lợi ích rõ ràng về tiện ích và trải nghiệm                                        |
+| **Giá rõ ràng, niêm yết**                                              | Đảm bảo tính minh bạch và giảm rủi ro khi thỏa thuận                            | **Niềm tin và minh bạch (Trust builder)** — được xếp thứ hai về tần suất mong muốn (≈ 58%)                                        |
+| **Ưu đãi/khuyến mãi đội bóng**                                         | Tạo động lực quay lại, tăng mức độ trung thành                                  | **Chiến lược tăng trưởng (Retention lever)** — tác động đến tần suất sử dụng, nhưng không phải yếu tố quyết định lựa chọn ban đầu |
+| **Nhận thông báo khi gần giờ đá / Nhắc lịch tự động**                  | Hỗ trợ quản lý thời gian, giảm bỏ lỡ lịch                                       | **Bổ trợ (Nice-to-have)** — giá trị phụ trợ, nên triển khai ở giai đoạn sau                                                       |
+
+---
+
+**Tổng kết:**
+Người dùng tập trung vào **ba trụ cột cốt lõi** của sản phẩm:
+
+1. **Đặt sân nhanh và chính xác (real-time scheduling)**
+2. **Thanh toán và giá minh bạch (trust & convenience)**
+3. **Tìm sân thuận tiện theo vị trí (location-based search)**
+
+Các tính năng khuyến khích như **ưu đãi**, **nhắc lịch**, hay **chia sẻ cho đội** nên được phát triển ở giai đoạn mở rộng nhằm tăng **tỷ lệ quay lại và mức độ gắn bó với ứng dụng**.
+
+#### V. Kỳ vọng và nhu cầu mở rộng
+<figure>
+  <img src="images/5.Cau-hoi-mo_word-count.png">
+  <figcaption>Hình 8: Biểu đồ word count đối với các câu hỏi mở</figcaption>
+</figure>
+1. **Tính năng mong muốn (Câu 10):**
+   Người dùng nhấn mạnh các yếu tố: **"đổi/hủy dễ dàng"**, **"chia sẻ lịch cho team"**, **"hiển thị tiện ích sân (ánh sáng, bãi xe)"** và **"xem lịch trống theo thời gian thực"**.
+
+2. **Ưu tiên hàng đầu:**
+   Các cụm phổ biến gồm **"CSKH nhanh chóng"**, **"thanh toán tiện lợi"**, **"đặt sân nhanh"**, và **"ưu đãi cho đội thường xuyên"**.
+
+3. **Điều muốn cải thiện:**
+   Cụm "minh bạch giá", "hết sân giờ đẹp", "liên hệ chủ sân" xuất hiện nhiều, cho thấy nhu cầu rõ ràng về **thông tin real-time và chính sách công bằng**.
+
+#### VI. Mức độ sẵn sàng sử dụng ứng dụng
+<figure>
+  <img src="images/6.Muc-do-san-sang.png">
+  <figcaption>Hình 9: Mức độ sẵn sàng sử dụng ứng dụng</figcaption>
+</figure>
+Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn sàng từ 4–5/5**, cho thấy thái độ tích cực đối với việc chuyển đổi sang nền tảng số. Tuy nhiên, nhóm còn lại tỏ ra e ngại về độ tin cậy và quy trình thanh toán — đây là rào cản cần truyền thông mạnh mẽ.
+
+#### VII. Đánh giá giả định ban đầu
+
+| Giả định ban đầu                                          | Kết quả kiểm chứng                                        | Đánh giá          |
+| --------------------------------------------------------- | --------------------------------------------------------- | ----------------- |
+| Người dùng gặp khó khi tìm sân trống và xác nhận nhanh    | Có, "trùng lịch" và "liên hệ chậm" chiếm tỷ trọng cao     | **Được xác nhận** |
+| Người dùng ưu tiên đổi/hủy linh hoạt và thanh toán online | Cả hai nằm trong nhóm tính năng điểm cao nhất             | **Được xác nhận** |
+| Người chơi đặt sân sát ngày                               | Đa số đặt trong 3–7 ngày hoặc ít hơn                      | **Được xác nhận** |
+| Giá chưa minh bạch là vấn đề chính                        | Từ khóa "giá", "hết sân", "không rõ ràng" xuất hiện nhiều | **Được xác nhận** |
+
+#### VIII. Insight & Cơ hội phát triển sản phẩm
+
+1. **Tối ưu trải nghiệm đặt sân:**
+   Cung cấp **lịch trống real-time**, xác nhận nhanh, và tự động thông báo thay đổi.
+
+2. **Tăng độ tin cậy:**
+   Tích hợp **CSKH online**, **đánh giá sân thực tế**, và **xếp hạng chủ sân**.
+
+3. **Chính sách minh bạch:**
+   Đưa ra **quy trình đổi/hủy rõ ràng**, **hoàn tiền tự động**, và **bảng giá công khai**.
+
+4. **Gia tăng giá trị cộng đồng:**
+   Cho phép **chia sẻ lịch cho đội**, **tính năng nhắc giờ**, và **ưu đãi nhóm thân thiết**.
+
+5. **Chiến lược tăng trưởng:**
+   Giai đoạn đầu tập trung nhóm **người chơi 18–30 tuổi**, tạo lòng tin qua **ưu đãi và tốc độ đặt nhanh**, sau đó mở rộng sang **chủ sân và đội nghiệp dư**.
+
 ## So sánh sản phẩm (>=5) 
 | # | Sản phẩm | Link | Tính năng nổi bật |       Ghi chú      | 
 |---|----------|------|-------------------|--------------------|
@@ -67,3 +204,4 @@ Bằng cách kết hợp hai góc nhìn này, nền tảng có thể tạo ra hi
 📍 Ngắn hạn: Tập trung phục vụ cộng đồng địa phương tại phường Hố Nai, xây dựng nền tảng người dùng tích cực và hệ thống sân uy tín.
 
 🚀 Dài hạn: Mở rộng toàn quốc, hướng tới trở thành nền tảng đặt sân bóng hàng đầu Việt Nam, phục vụ hệ sinh thái thể thao phong trào đang ngày càng phát triển.
+
