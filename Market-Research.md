@@ -164,7 +164,9 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
 | 6 | Sporta | 1 | Thấp | Phù hợp với việc quản lý đội bóng và kết nối người chơi hơn là đặt sân. |
 
 # Danh sách hình ảnh minh chứng sử dụng app/web.
-- [Ảnh minh chứng sử dụng Alobo](https://drive.google.com/drive/folders/1J-07PrOvLZr3Lmk3Sb2gOYXuEfhx0yD3?usp=sharing)
+<br>• Ảnh minh chứng sử dụng Alobo
+![z7101574073032_1842c061f19f387f3a7e2549fd725469](https://github.com/user-attachments/assets/6f24554e-00d2-46a0-8b97-406ab81ddfa9)
+
 - [Ảnh minh chứng sử dụng HiSport](https://drive.google.com/drive/folders/1RCHXtfGzDQ47_Gvs0Nd5ugFY_rAKJEAF?usp=sharing)
 - [Ảnh minh chứng sử dụng Thế Giới Thể Thao](https://drive.google.com/drive/folders/1HTBBam1Kkjs2_yY5iY1JLVrXA0xtJy2V?usp=sharing)
 - [Ảnh minh chứng sử dụng Đặt Sân 247](https://drive.google.com/drive/folders/1vaP-MlXKMc-qcHZx7fwx_z8vMdKHEEed?usp=sharing)
