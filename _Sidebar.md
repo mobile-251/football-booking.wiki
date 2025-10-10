@@ -4,4 +4,4 @@
 - [[Nghiên cứu thị trường|Market-Research]]
 - [[Mô hình kinh doanh (Canvas)|Business-Canvas]]
 - [[Tính năng MVP|MVP-Features]]
-- [[Luồng người dùng|User-Flows]]
+- [[Sơ đồ luồng người dùng|User-Flows]]

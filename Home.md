@@ -1,13 +1,11 @@
-# ⚽ Project Overview
+# ⚽ Trang chủ
 > Mobile platform that helps amateur football teams discover, compare, and book available pitches in Vietnam.
 
-## Quick Links
-- [[Project Overview]]
-- [[Market Research]]
-- [[Business Canvas]]
-- [[MVP Features]]
-- [[User Flows]]
+## Đường dẫn nhanh
+- [[Trang chủ|Home]]
+- [[Tổng quan dự án|Project-Overview]]
+- [[Nghiên cứu thị trường|Market-Research]]
+- [[Mô hình kinh doanh (Canvas)|Business-Canvas]]
+- [[Tính năng MVP|MVP-Features]]
+- [[Sơ đồ luồng người dùng|User-Flows]]
 
-### Resource Folders
-- Image folder: `images/`
-- Diagram folder: `diagrams/`

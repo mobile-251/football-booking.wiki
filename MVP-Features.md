@@ -1,4 +1,4 @@
-# MVP Features
+# Tính năng MVP
 
 ## 1. Danh sách tính năng & Ma trận Impact–Effort
 
