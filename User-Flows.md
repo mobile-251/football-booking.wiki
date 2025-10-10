@@ -177,4 +177,3 @@ Sau khi xử lý yêu cầu (chấp nhận hoặc từ chối), hệ thống **c
 ### 8. Kết thúc
 Chủ sân có thể tiếp tục theo dõi **lịch đặt sân**, **trạng thái hiện tại**, và **các yêu cầu mới** trong hệ thống.
 
-> Add supporting diagrams in `diagrams/flow-booking.png` or similar when available.
