@@ -28,7 +28,7 @@ Khảo sát gồm **166 mẫu hợp lệ**, tập trung vào hành vi đặt sâ
 
 3. **Thời điểm đặt sân:**
 <p align="center">
-  <img src="images/2.Hanh-vi_Hinh-thuc-dat-san.png"><br>
+  <img src="images/2.Hanh-vi_Thoi-gian-dat-san.png><br>
   <em>Hình 3: Thời điểm đặt sân</em>
 </p>
 
