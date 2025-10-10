@@ -151,6 +151,41 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
 
 # Danh sách hình ảnh minh chứng sử dụng app/web.
 <br>• Ảnh minh chứng sử dụng Alobo
+![z7103475869309_8c2e9f965f3613da1c074979212c8e03]()
+![z7103475875167_89f7ee00353f40a40c17753280c1b851](https://github.com/user-attachments/assets/bc0030b8-857c-43a6-a323-86e2fdbb9745)
+![z7103475877858_d3e3e7729e00d085f6fa48b6ce044bb8](https://github.com/user-attachments/assets/ce1124ef-af6a-47b8-a7f2-6abfe3e56840)
+![z7103475884453_b39258ca93bb6c73f23d83bd7e07d8cb](https://github.com/user-attachments/assets/dc78ee8f-13eb-4aae-a938-867be48fbfe1)
+![z7103475893355_b284396bbfa197955ac0dc743f1d515a](https://github.com/user-attachments/assets/88cd7a9c-4d29-49a0-a723-8d5ae4552a1b)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6334f604-5ada-4005-a61c-75d22ae356c1" alt="Ảnh minh chứng Alobo"><br>
+  <em>Hình 11. Tính năng tìm sân bóng theo tên.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3a6040be-6f23-4d0c-96d3-b470c44f625a" alt="Ảnh minh chứng Alobo"><br>
+  <em>Hình 11. Tính năng tìm sân bóng theo tên.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3a6040be-6f23-4d0c-96d3-b470c44f625a" alt="Ảnh minh chứng Alobo"><br>
+  <em>Hình 11. Tính năng tìm sân bóng theo tên.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3a6040be-6f23-4d0c-96d3-b470c44f625a" alt="Ảnh minh chứng Alobo"><br>
+  <em>Hình 11. Tính năng tìm sân bóng theo tên.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3a6040be-6f23-4d0c-96d3-b470c44f625a" alt="Ảnh minh chứng Alobo"><br>
+  <em>Hình 11. Tính năng tìm sân bóng theo tên.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3a6040be-6f23-4d0c-96d3-b470c44f625a" alt="Ảnh minh chứng Alobo"><br>
+  <em>Hình 11. Tính năng tìm sân bóng theo tên.</em>
+</p>
 
 <br>• Ảnh minh chứng sử dụng HiSport
 
