@@ -269,10 +269,6 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
 </p>
 
 <br>• Ảnh minh chứng sử dụng Sân Bóng Totti
-![z7103414181140_8184a69690a7646e65ba7edf5cdeef07]()
-![z7103414181158_c4146933f5364f1227dc71435ed0bdfa]()
-![z7103414181242_9feef52d1db737dfb51c55b5e5103eee]()
-![z7103414239750_0573dcc958d886835ee230dfe580eb04]()
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/71898987-3036-4aeb-b774-f3eda4698cb7" alt="Ảnh minh chứng Sân bóng Totti"><br>
@@ -291,7 +287,7 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/2e27b65e-c489-4a09-8403-3833f378c829" alt="Ảnh minh chứng Sân bóng Totti"><br>
-  <em>Hình 11. Kiểm tra và tiến hành đặt sân nếu thời gian hợp lệ. </em>
+  <em>Hình 11. Kiểm tra và tiến hành đặt sân nếu thời gian hợp lệ. </em> <br>
   <small><em>Ghi chú: Trải nghiệm khá tệ, không xác thực SĐT, không tự lọc thời gian đã qua trong ngày. </em></small>
 </p>
 
