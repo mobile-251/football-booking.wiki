@@ -84,7 +84,6 @@ Người dùng đánh giá cao nhất các tính năng **giúp việc đặt sâ
 | **Ưu đãi/khuyến mãi đội bóng**                                         | Tạo động lực quay lại, tăng mức độ trung thành                                  | **Chiến lược tăng trưởng (Retention lever)** — tác động đến tần suất sử dụng, nhưng không phải yếu tố quyết định lựa chọn ban đầu |
 | **Nhận thông báo khi gần giờ đá / Nhắc lịch tự động**                  | Hỗ trợ quản lý thời gian, giảm bỏ lỡ lịch                                       | **Bổ trợ (Nice-to-have)** — giá trị phụ trợ, nên triển khai ở giai đoạn sau                                                       |
 
----
 
 **Tổng kết:**
 Người dùng tập trung vào **ba trụ cột cốt lõi** của sản phẩm:
