@@ -193,7 +193,40 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
   <em>Hình 14. Đặt sân bóng theo yêu cầu hoặc theo các khung giờ cố định.</em>
 </p>
 
-<br>• Ảnh minh chứng sử dụng Đặt Sân 247
+<br>• Ảnh minh chứng sử dụng Đặt Sân 247(Web)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/376fb4d4-bae3-443d-a321-54af6cbe7f49" alt="Ảnh minh chứng Thế Giới Thể Thao"><br>
+  <em>Hình 11. Giao diện Web Đặt sân 247.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c6b82113-2354-41ce-887c-a2d14b50fef1" alt="Ảnh minh chứng Thế Giới Thể Thao"><br>
+  <em>Hình 11. Tính năng tìm sân bóng theo tên.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/dbcf9bd5-85bc-44a1-9cfb-580610635fb7" alt="Ảnh minh chứng Thế Giới Thể Thao"><br>
+  <em>Hình 11. Tính năng tìm sân bóng theo tên(Result).</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/640b7066-8b36-4ab7-becf-ca088252c36f" alt="Ảnh minh chứng Thế Giới Thể Thao"><br>
+  <em>Hình 11. Xem chi tiết sân bóng.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1258bc48-8e64-4b06-87ea-60fcc9fd0f1c" alt="Ảnh minh chứng Thế Giới Thể Thao"><br>
+  <em>Hình 11. Chọn khung giờ và đặt sân.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/26e7fed4-1ab5-4c60-ad5f-191ad7bd5d48" alt="Ảnh minh chứng Thế Giới Thể Thao"><br>
+  <em>Hình 11. Nhập thông tin và thanh toán.</em>
+</p>
+
+
+<br>• Ảnh minh chứng sử dụng Đặt Sân 247(App)
 
 <br>• Ảnh minh chứng sử dụng Sân Bóng Totti
 
