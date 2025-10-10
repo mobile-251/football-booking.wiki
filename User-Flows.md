@@ -86,9 +86,95 @@ Quy trình tìm kiếm hoàn tất khi người dùng chọn được sân mong 
 
 
 ## Flow 3: Đặt sân bóng 
+
+**Mục tiêu**: Giúp người chơi hoàn tất quy trình đặt sân bóng thông qua việc chọn sân, đặt lịch, xác nhận và thanh toán, đồng thời thông báo kết quả đến chủ sân.
+
 <img width="550" alt="mobile-user-flow-Booking drawio" src="https://github.com/user-attachments/assets/7040afc1-cc94-4d92-a33d-60b1e9a07190" />
 
+### 1. Bắt đầu
+Người chơi chọn một **sân bóng cụ thể** từ danh sách gợi ý (ở bước tìm kiếm).
+
+### 2. Xem lịch khả dụng
+Hệ thống hiển thị **lịch khả dụng hiện tại của sân** để người chơi chọn khung giờ mong muốn.
+
+- Nếu **khung giờ không hợp lệ** (đã có người đặt, trùng lịch, hoặc quá giờ hoạt động) → hiển thị thông báo và quay lại bước chọn lại thời gian.  
+- Nếu **khung giờ hợp lệ** → chuyển sang bước xác nhận đặt sân.
+
+### 3. Xác nhận đặt sân
+Người chơi kiểm tra lại toàn bộ thông tin trước khi đặt:
+- Tên sân  
+- Thời gian – ngày giờ đặt  
+- Giá thuê sân  
+- Phương thức thanh toán  
+
+Khi người chơi xác nhận, hệ thống tiến hành quy trình thanh toán.
+
+### 4. Thanh toán
+Người chơi chọn **hình thức thanh toán**:
+
+#### Trường hợp 1 – Thanh toán tiền mặt
+- Người chơi chọn **“Tiền mặt”**.  
+- Hệ thống lưu lại thông tin đặt sân.  
+- Sau khi đặt thành công, chủ sân sẽ được thông báo.
+
+#### Trường hợp 2 – Thanh toán chuyển khoản
+- Người chơi chọn **“Chuyển khoản”** và thực hiện thao tác chuyển tiền cho chủ sân.  
+- Sau đó hệ thống **xác nhận giao dịch**:
+  - Nếu **thanh toán thành công** → tiếp tục lưu thông tin đặt sân.  
+  - Nếu **thanh toán thất bại** → hiển thị thông báo lỗi và cho phép người dùng thử lại.
+
+### 5. Lưu thông tin đặt sân
+Khi thanh toán (hoặc xác nhận đặt sân tiền mặt) hoàn tất, hệ thống:
+- Lưu thông tin đặt sân vào cơ sở dữ liệu.  
+- Gửi **thông báo đến chủ sân** về lịch đặt mới.
+
+### 6. Kết thúc
+Sau khi chủ sân nhận được thông báo, hệ thống hiển thị trạng thái **“Đặt sân thành công”** cho người chơi.  
+Quy trình đặt sân hoàn tất.
+
 ## Flow 4: Quản lý đặt sân bóng của chủ sân
+
+**Mục tiêu**: Giúp **chủ sân** theo dõi, xử lý và xác nhận các yêu cầu đặt sân từ người chơi, cũng như quản lý lịch sân và thực hiện xác nhận hoặc hoàn tiền khi cần thiết.
+
 <img width="550" alt="mobile-user-flow-Quản lý đặt sân cho chủ sân drawio" src="https://github.com/user-attachments/assets/0b40ed8c-e0be-4369-9761-01c3aa7bbb79" />
+
+### 1. Bắt đầu
+Chủ sân **đăng nhập** vào hệ thống quản lý sân bóng.
+
+### 2. Xem danh sách sân
+Sau khi đăng nhập, hệ thống hiển thị **danh sách các sân** mà chủ sân đang quản lý.
+
+### 3. Kiểm tra yêu cầu mới
+Hệ thống kiểm tra xem có **yêu cầu đặt sân mới** nào không:
+
+- Nếu **không có yêu cầu mới** → chủ sân có thể xem **lịch và trạng thái hiện tại của các sân** (đặt, trống, bảo trì, v.v.).  
+- Nếu **có yêu cầu mới** → chuyển sang bước xem chi tiết yêu cầu.
+
+### 4. Xem chi tiết yêu cầu
+Chủ sân chọn yêu cầu để xem thông tin chi tiết, bao gồm:
+- Tên người chơi  
+- Thời gian và khung giờ đặt  
+- Phương thức thanh toán  
+- Trạng thái giao dịch (nếu có)
+
+### 5. Kiểm tra và xác nhận yêu cầu
+Chủ sân **kiểm tra thông tin chi tiết** của yêu cầu (bao gồm thông tin người chơi và thanh toán).
+
+- Nếu **đồng ý** → chấp nhận yêu cầu và gửi thông báo cho người chơi.  
+- Nếu **không đồng ý** → kiểm tra thông tin thanh toán để xử lý hoàn tiền (nếu cần).
+
+### 6. Xử lý theo phương thức thanh toán
+
+#### Trường hợp 1 – Thanh toán tiền mặt
+- Hệ thống gửi **thông báo trực tiếp cho người chơi** về việc yêu cầu bị từ chối hoặc xác nhận đặt sân thành công.
+
+#### Trường hợp 2 – Thanh toán chuyển khoản
+- Nếu yêu cầu bị từ chối → hệ thống kích hoạt **chính sách hoàn trả tiền sân** và thông báo lại cho người chơi.
+
+### 7. Cập nhật trạng thái sân
+Sau khi xử lý yêu cầu (chấp nhận hoặc từ chối), hệ thống **cập nhật trạng thái của sân** tương ứng trong lịch hoạt động.
+
+### 8. Kết thúc
+Chủ sân có thể tiếp tục theo dõi **lịch đặt sân**, **trạng thái hiện tại**, và **các yêu cầu mới** trong hệ thống.
 
 > Add supporting diagrams in `diagrams/flow-booking.png` or similar when available.
