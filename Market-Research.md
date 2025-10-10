@@ -2,16 +2,28 @@
 ## So sánh sản phẩm (>=5) 
 | # | Sản phẩm | Link | Tính năng nổi bật |       Ghi chú      | 
 |---|----------|------|-------------------|--------------------|
-| 1 | Sporta | [Google Play](https://play.google.com/store/apps/details?id=vn.sporta.sportaandroid) | Nền tảng toàn quốc không chỉ hỗ trợ đặt sân bóng mà còn xây dựng cộng đồng người chơi bóng đá. Người dùng có thể:<br>•  Nhanh chóng tìm sân và đối thủ chỉ trong vài phút.<br>•  Kết nối và đánh giá đối thủ sau mỗi trận đấu.<br>•  Tham gia bảng xếp hạng và nhận phần thưởng hấp dẫn.<br>• Tạo hồ sơ cá nhân và đội bóng để thể hiện thành tích.<br>• Trải nghiệm giao diện hiện đại, mượt mà giúp nâng cao trải nghiệm người dùng. | Sở hữu cộng đồng mạnh và yếu tố “gamification” hấp dẫn, tuy nhiên mức độ hỗ trợ đặt sân còn khác nhau giữa các khu vực. Không cung cấp dịch vụ đặt trọng tài. |
-| 2 | Alobo | [app.alobo.vn](https://app.alobo.vn/) | Nền tảng đặt sân đa môn thể thao, cho phép người dùng dễ dàng tìm kiếm và đặt sân cho nhiều môn, bao gồm bóng đá. Quy trình thao tác đơn giản, tiện lợi:<br>• Tìm địa điểm → chọn sân → chọn ngày giờ → nhập thông tin → thanh toán. | Tính năng tìm kiếm theo khu vực chưa được tối ưu. Dù có thể lọc theo vị trí, ứng dụng không hiển thị danh sách tỉnh/thành. Sau khi có thay đổi hành chính, hệ thống vẫn sử dụng đơn vị quận/phường cũ, chưa cập nhật tên xã hoặc khu vực mới. Không cung cấp dịch vụ đặt trọng tài. |
+| 1 | Alobo | [app.alobo.vn](https://app.alobo.vn/) | Nền tảng đặt sân đa môn thể thao, cho phép người dùng dễ dàng tìm kiếm và đặt sân cho nhiều môn, bao gồm bóng đá. Quy trình thao tác đơn giản, tiện lợi:<br>• Tìm địa điểm → chọn sân → chọn ngày giờ → nhập thông tin → thanh toán. | Tính năng tìm kiếm theo khu vực chưa được tối ưu. Dù có thể lọc theo vị trí, ứng dụng không hiển thị danh sách tỉnh/thành. Sau khi có thay đổi hành chính, hệ thống vẫn sử dụng đơn vị quận/phường cũ, chưa cập nhật tên xã hoặc khu vực mới. Không cung cấp dịch vụ đặt trọng tài. |
+| 2 | HiSport | [hisport.vn](https://play.google.com/store/apps/details?id=vn.vietcas.hisport&hl=en) | Nền tảng đặt sân đa môn thể thao, hỗ trợ nhiều loại hình như bóng đá, cầu lông, tennis,... Ứng dụng có hệ thống sân phong phú và chức năng tìm kiếm – lọc theo khu vực hoạt động hiệu quả, giúp người dùng dễ dàng tìm và đặt sân phù hợp nhu cầu. Quy trình thao tác đơn giản, thân thiện: <br>• Chọn địa điểm → Chọn sân → Chọn thời gian → Nhập thông tin → Thanh toán. | Tồn tại lỗi UI trong bộ lọc khoảng cách: khi chọn các tùy chọn như “dưới 1 km”, “dưới 3 km”, “dưới 5 km”,... thì kết quả không hiển thị ngay trên giao diện. Chỉ khi nhấn “Áp dụng” và quay lại bộ lọc, người dùng mới thấy thay đổi được cập nhật. Có thể là do lỗi two-way binding chưa đồng bộ trong phần xử lý giao diện. |
 | 3 | Thế Giới Thể Thao | [thegioithethao.vn/san-the-thao](https://thegioithethao.vn/san-the-thao) | <br>• Hỗ trợ đa môn thể thao, trong đó có bóng đá. <br>• Hỗ trợ đặt sân. <br>• Tìm đối thủ <br>• Tìm kiếm địa điểm theo khu vực. | Tương tự các nền tảng khác, hệ thống chưa cập nhật ranh giới hành chính sau khi sáp nhập tỉnh/huyện. Ngoài ra, không hỗ trợ đặt trọng tài. Bộ lọc giá chỉ bao gồm các mức 500K–1M VND, 1M–2M VND, 2M–3M VND, 3M–4M VND, trong khi hầu hết sân bóng tại Việt Nam có giá khoảng 300K–400K, khiến bộ lọc này thiếu tính thực tế. Không cung cấp dịch vụ đặt trọng tài. |
 | 4 | Đặt Sân 247 | https://datsan247.com/ | Hỗ trợ đặt sân thể thao trên toàn quốc, bao gồm nhiều môn thể thao khác nhau, với giá cả minh bạch và tích hợp thanh toán trực tuyến. | Chưa bao phủ đầy đủ các khu vực nhỏ (ví dụ: không có sân tại khu vực Biên Hòa, Đồng Nai). Bộ lọc vị trí chưa được tối ưu — người dùng không thể tìm theo tỉnh/thành, mà phải chọn trực tiếp tọa độ bản đồ (ví dụ: “XWG5+H49, Tân Hòa, Biên Hòa, Đồng Nai”), gây bất tiện khi sử dụng. Ngoài ra, hệ thống vẫn sử dụng ranh giới hành chính cũ sau khi sáp nhập quận/huyện, khiến trải nghiệm tìm kiếm vị trí kém trực quan. Không cung cấp dịch vụ đặt trọng tài. |
 | 5 | Sân Bóng Totti | https://sanbongtotti.vn/book-pitch/book/ | • Hệ thống đặt sân cho chuỗi sân bóng Totti. <br>• Cho phép người dùng xem các khung giờ trống. <br>• Chọn khoảng thời gian và xác nhận đặt sân trực tiếp trên website. | Chỉ giới hạn trong mạng lưới sân của Totti, nên không phải khu vực nào cũng có sân trống. Trải nghiệm người dùng còn bất tiện: khi chọn giờ bắt đầu, hệ thống không tự động lọc các giờ kết thúc sớm hơn giờ bắt đầu. Ngoài ra, khi chọn 5:00 sáng, hệ thống yêu cầu bắt đầu từ 5:30 sáng nhưng lại không cho phép người dùng chọn trực tiếp “5:30” làm giờ bắt đầu. Không cung cấp dịch vụ đặt trọng tài. |
+| 6 | Sporta | [Google Play](https://play.google.com/store/apps/details?id=vn.sporta.sportaandroid) | Ứng dụng tập trung vào kết nối và quản lý cộng đồng người chơi bóng đá, cho phép người dùng tạo – quản lý đội bóng, tìm đối thủ phù hợp và tham gia các trận đấu một cách linh hoạt. Ngoài ra, người dùng có thể:<br>• Theo dõi và cập nhật thành tích đội bóng.<br>• Đánh giá, xếp hạng và tham gia các thử thách theo mùa.<br>• Xây dựng hồ sơ cá nhân với điểm phong độ và danh hiệu.<br>• Giao diện hiện đại, trải nghiệm mang tính cạnh tranh cao. | Ứng dụng thiên về tính năng gamification và quản lý đội bóng, thay vì tập trung vào đặt sân. Việc hỗ trợ đặt sân còn hạn chế, chủ yếu phụ thuộc vào đối tác liên kết trong từng khu vực. |
 
-# Bảng tổng hợp so sánh theo tiêu chí
-| # | Sản phẩm | Dễ sử dụng | Mức độ phù hợp với sinh viên |       Ghi chú      | 
-|---|----------|------------|------------------------------|--------------------|
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+# | Sản phẩm | Dễ sử dụng | Mức độ phù hợp với sinh viên | Ghi chú
+-- | -- | -- | -- | --
+1 | Alobo | 4 | Cao | Ứng dụng thân thiện, thao tác đặt sân nhanh chóng, hỗ trợ đa môn thể thao.
+2 | HiSport | 4 | Cao | Giao diện trực quan, nhiều sân thể thao, lọc tìm kiếm hiệu quả.
+3 | Thế Giới Thể Thao | 4 | Cao | Hỗ trợ nhiều loại sân, phù hợp người dùng mới bắt đầu đặt sân online.
+4 | Đặt Sân 247 | 3 | Trung Bình | Có nhiều sân nhưng chức năng tìm kiếm chưa tối ưu, giao diện hơi cũ.
+5 | Sân Bóng Totti | 3 | Trung Bình | Phù hợp người chơi tại khu vực cụ thể, ít sân hơn so với các nền tảng khác.
+6 | Sporta | 1 | Thấp | Phù hợp với việc quản lý đội bóng và kết nối người chơi hơn là đặt sân.
 
+</body></html><!--EndFragment-->
+</body>
+</html>
 # 🧩 Insights
 ## ⚽ Insight 1 — Góc nhìn người chơi
 
