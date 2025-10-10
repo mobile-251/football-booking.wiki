@@ -165,13 +165,19 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
 
 # Danh sách hình ảnh minh chứng sử dụng app/web.
 <br>• Ảnh minh chứng sử dụng Alobo
-![z7101574073032_1842c061f19f387f3a7e2549fd725469](https://github.com/user-attachments/assets/6f24554e-00d2-46a0-8b97-406ab81ddfa9)
 
-- [Ảnh minh chứng sử dụng HiSport](https://drive.google.com/drive/folders/1RCHXtfGzDQ47_Gvs0Nd5ugFY_rAKJEAF?usp=sharing)
-- [Ảnh minh chứng sử dụng Thế Giới Thể Thao](https://drive.google.com/drive/folders/1HTBBam1Kkjs2_yY5iY1JLVrXA0xtJy2V?usp=sharing)
-- [Ảnh minh chứng sử dụng Đặt Sân 247](https://drive.google.com/drive/folders/1vaP-MlXKMc-qcHZx7fwx_z8vMdKHEEed?usp=sharing)
-- [Ảnh minh chứng sử dụng Sân Bóng Totti](https://drive.google.com/drive/folders/1ik2Llj2mjPVKuykQBlnxEVAcwDFLUexU?usp=sharing)
-- [Ảnh minh chứng sử dụng Sporta](https://drive.google.com/drive/folders/1x9ZusKL7281cEvKuguhZYjOJB3C2B6Pn?usp=sharing)
+<br>• Ảnh minh chứng sử dụng HiSport
+<figure>
+  <img src="https://github.com/user-attachments/assets/6f24554e-00d2-46a0-8b97-406ab81ddfa9" alt="Sử dụng Thế Giới Thể Thao" width="400">
+  <figcaption>Hình 1. Giao diện sử dụng ứng dụng Thế Giới Thể Thao.</figcaption>
+</figure>
+
+
+<br>• Ảnh minh chứng sử dụng Đặt Sân 247
+
+<br>• Ảnh minh chứng sử dụng Sân Bóng Totti
+
+<br>• Ảnh minh chứng sử dụng Sporta
 
 
 # 🧩 Insights
