@@ -64,7 +64,7 @@ Khảo sát gồm **166 mẫu hợp lệ**, tập trung vào hành vi đặt sâ
 </p>
 
 <p align="center"> 
-<img src="images/4.Tinh-nang_Thu-tu-quan-trong.png><br> 
+<img src="images/4.Tinh-nang_Do-quan-trong-by-fea.png"><br> 
 <em>Hình 7: Thứ tự quan trọng của từng tính năng</em>
 </p>
 
