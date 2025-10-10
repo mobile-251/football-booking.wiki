@@ -176,6 +176,20 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
   <em>Hình 11. Tính năng tìm sân bóng theo tên.</em>
 </p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ef197b3a-2c78-4def-a932-b368c07077e1" alt="Ảnh minh chứng Thế Giới Thể Thao"><br>
+  <em>Hình 12. Tính năng tìm kiếm sân bóng theo vị trí.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/54748d9e-5874-4515-b4d4-1f1331a76411" alt="Ảnh minh chứng Thế Giới Thể Thao"><br>
+  <em>Hình 13. Tính năng tìm sân bóng theo giá tiền.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/77bf99a1-d16f-447d-a6c9-ae4857003027" alt="Ảnh minh chứng Thế Giới Thể Thao"><br>
+  <em>Hình 14. Đặt sân bóng theo yêu cầu hoặc theo các khung giờ cố định.</em>
+</p>
 
 <br>• Ảnh minh chứng sử dụng Đặt Sân 247
 
