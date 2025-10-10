@@ -165,7 +165,7 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
 
 <br>• Ảnh minh chứng sử dụng HiSport
 <figure>
-  <img src="https://github.com/user-attachments/assets/6f24554e-00d2-46a0-8b97-406ab81ddfa9" alt="Sử dụng Thế Giới Thể Thao" width="400">
+  <img src="https://github.com/user-attachments/assets/6f24554e-00d2-46a0-8b97-406ab81ddfa9" alt="Sử dụng Thế Giới Thể Thao">
   <figcaption>Hình 1. Giao diện sử dụng ứng dụng Thế Giới Thể Thao.</figcaption>
 </figure>
 
