@@ -16,36 +16,36 @@ Khảo sát gồm **166 mẫu hợp lệ**, tập trung vào hành vi đặt sâ
 <p align="center">
   <img src="images/2.Hanh-vi_Vai-tro.png"><br>
   <em>Hình 1: Vai trò</em>
-</figure>
+</p>
 
-<figure>
-  <img src="images/2.Hanh-vi_Hinh-thuc-dat-san.png" style="display: block; margin: 0 auto;">
-  <figcaption style="font-style: italic; margin-top: 4px;">Hình 2: Cách đặt sân</figcaption>
-</figure>
+<p align="center">
+  <img src="images/2.Hanh-vi_Hinh-thuc-dat-san.png">
+  <em>Hình 2: Cách đặt sân</em>
+</p>
 
    Phần lớn người tham gia đóng vai trò **"người chơi" hoặc "người đặt sân cho đội"**.
    Hình thức đặt sân phổ biến nhất hiện nay là **liên hệ trực tiếp** hoặc **thông qua bạn bè**, cho thấy thị trường còn thiếu nền tảng trung gian đáng tin cậy.
 
 3. **Thời điểm đặt sân:**
-<figure>
+<p align="center">
   <img src="images/2.Hanh-vi_Hinh-thuc-dat-san.png">
-  <figcaption>Hình 3: Thời điểm đặt sân</figcaption>
-</figure>
+  <em>Hình 3: Thời điểm đặt sân</em>
+</p>
 
    Đa số người dùng **đặt sân trong khoảng 3–7 ngày trước trận**. Điều này thể hiện nhu cầu dự báo lịch và khả năng điều chỉnh linh hoạt, là cơ hội để app cung cấp tính năng **"xem lịch trống theo thời gian thực"** hoặc **"đổi/hủy nhanh"**.
 
 #### III. Khó khăn và trải nghiệm hiện tại
 
 1. **Khó khăn chính:**
-<figure>
+<p align="center">
   <img src="images/3.Kho-khan_pareto.png">
-  <figcaption>Hình 4: Tỷ trọng và mức ảnh hưởng của các khó khăn trong đặt sân</figcaption>
-</figure>
+  <em>Hình 4: Tỷ trọng và mức ảnh hưởng của các khó khăn trong đặt sân</em>
+</p>
 
-<figure>
+<p align="center">
   <img src="images/3.Kho-khan_khong-hai-long.png">
-  <figcaption>Hình 5: Trải nghiệm không hài lòng khi đặt </figcaption>
-</figure>
+  <em>Hình 5: Trải nghiệm không hài lòng khi đặt </em>
+</p>
 
    Các vấn đề thường gặp gồm:
 
@@ -58,20 +58,20 @@ Khảo sát gồm **166 mẫu hợp lệ**, tập trung vào hành vi đặt sâ
    Phân tích từ khóa tự do cho thấy các cụm "trùng lịch", "chủ sân không phản hồi", "thanh toán rắc rối" xuất hiện với tần suất cao. Đây là các điểm nghẽn chính trong hành trình người dùng cần được giải quyết trong giai đoạn MVP.
 
 #### IV. Mức độ quan trọng của các tính năng
-<figure>
+<p align="center">
   <img src="images/4.Tinh-nang_Do-quan-trong.png">
-  <figcaption>Hình 6: Điểm quan trọng của từng tính năng</figcaption>
-</figure>
+  <em>Hình 6: Điểm quan trọng của từng tính năng</em>
+</p>
 
-<figure>
+<p align="center">
   <img src="images/4.Tinh-nang_Do-quan-trong-by-fea.png">
-  <figcaption>Hình 7: Thứ tự quan trọng của các tính năng</figcaption>
-</figure>
+  <em>Hình 7: Thứ tự quan trọng của các tính năng</em>
+</p>
 
-<figure>
+<p align="center">
   <img src="images/4.Tinh-nang_mong-muon.png">
-  <figcaption>Hình 8: Tính năng mong muốn có trong ứng dụng đặt sân</figcaption>
-</figure>
+  <em>Hình 8: Tính năng mong muốn có trong ứng dụng đặt sân</em>
+</p>
 
 Người dùng đánh giá cao nhất các tính năng **giúp việc đặt sân trở nên nhanh, minh bạch và thuận tiện**. Dữ liệu cho thấy các tính năng liên quan đến **lịch đặt sân, vị trí sân và thanh toán** chiếm tỷ lệ **Top2Box (mức 4–5)** cao nhất, đồng thời cũng xuất hiện thường xuyên nhất trong câu hỏi mở về “tính năng mong muốn”.
 
@@ -96,10 +96,10 @@ Người dùng tập trung vào **ba trụ cột cốt lõi** của sản phẩm
 Các tính năng khuyến khích như **ưu đãi**, **nhắc lịch**, hay **chia sẻ cho đội** nên được phát triển ở giai đoạn mở rộng nhằm tăng **tỷ lệ quay lại và mức độ gắn bó với ứng dụng**.
 
 #### V. Kỳ vọng và nhu cầu mở rộng
-<figure>
+<p align="center">
   <img src="images/5.Cau-hoi-mo_word-count.png">
-  <figcaption>Hình 8: Biểu đồ word count đối với các câu hỏi mở</figcaption>
-</figure>
+  <em>Hình 8: Biểu đồ word count đối với các câu hỏi mở</em>
+</p>
 
 1. **Tính năng mong muốn (Câu 10):**
    Người dùng nhấn mạnh các yếu tố: **"đổi/hủy dễ dàng"**, **"chia sẻ lịch cho team"**, **"hiển thị tiện ích sân (ánh sáng, bãi xe)"** và **"xem lịch trống theo thời gian thực"**.
@@ -111,10 +111,10 @@ Các tính năng khuyến khích như **ưu đãi**, **nhắc lịch**, hay **ch
    Cụm "minh bạch giá", "hết sân giờ đẹp", "liên hệ chủ sân" xuất hiện nhiều, cho thấy nhu cầu rõ ràng về **thông tin real-time và chính sách công bằng**.
 
 #### VI. Mức độ sẵn sàng sử dụng ứng dụng
-<figure>
+<p align="center">
   <img src="images/6.Muc-do-san-sang.png">
-  <figcaption>Hình 9: Mức độ sẵn sàng sử dụng ứng dụng</figcaption>
-</figure>
+  <em>Hình 9: Mức độ sẵn sàng sử dụng ứng dụng</em>
+</p>
 
 Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn sàng từ 4–5/5**, cho thấy thái độ tích cực đối với việc chuyển đổi sang nền tảng số. Tuy nhiên, nhóm còn lại tỏ ra e ngại về độ tin cậy và quy trình thanh toán — đây là rào cản cần truyền thông mạnh mẽ.
 
