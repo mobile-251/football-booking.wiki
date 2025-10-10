@@ -65,7 +65,7 @@ Khảo sát gồm **166 mẫu hợp lệ**, tập trung vào hành vi đặt sâ
 
 <p align="center"> 
 <img src="images/4.Tinh-nang_Thu-tu-quan-trong.png><br> 
-<em><strong>Hình 7.</strong> Thứ tự quan trọng của các tính năng</em> 
+<em>Hình 7: Thứ tự quan trọng của từng tính năng</em>
 </p>
 
 <p align="center">
