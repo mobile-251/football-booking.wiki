@@ -94,22 +94,8 @@ Người dùng tập trung vào **ba trụ cột cốt lõi** của sản phẩm
 
 Các tính năng khuyến khích như **ưu đãi**, **nhắc lịch**, hay **chia sẻ cho đội** nên được phát triển ở giai đoạn mở rộng nhằm tăng **tỷ lệ quay lại và mức độ gắn bó với ứng dụng**.
 
-#### V. Kỳ vọng và nhu cầu mở rộng
-<p align="center">
-  <img src="images/5.Cau-hoi-mo_word-count.png"><br>
-  <em>Hình 8: Biểu đồ word count đối với các câu hỏi mở</em>
-</p>
 
-1. **Tính năng mong muốn (Câu 10):**
-   Người dùng nhấn mạnh các yếu tố: **"đổi/hủy dễ dàng"**, **"chia sẻ lịch cho team"**, **"hiển thị tiện ích sân (ánh sáng, bãi xe)"** và **"xem lịch trống theo thời gian thực"**.
-
-2. **Ưu tiên hàng đầu:**
-   Các cụm phổ biến gồm **"CSKH nhanh chóng"**, **"thanh toán tiện lợi"**, **"đặt sân nhanh"**, và **"ưu đãi cho đội thường xuyên"**.
-
-3. **Điều muốn cải thiện:**
-   Cụm "minh bạch giá", "hết sân giờ đẹp", "liên hệ chủ sân" xuất hiện nhiều, cho thấy nhu cầu rõ ràng về **thông tin real-time và chính sách công bằng**.
-
-#### VI. Mức độ sẵn sàng sử dụng ứng dụng
+#### V. Mức độ sẵn sàng sử dụng ứng dụng
 <p align="center">
   <img src="images/6.Muc-do-san-sang.png"><br>
   <em>Hình 9: Mức độ sẵn sàng sử dụng ứng dụng</em>
