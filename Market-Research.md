@@ -17,6 +17,7 @@ Khảo sát gồm **166 mẫu hợp lệ**, tập trung vào hành vi đặt sâ
   <img src="images/2.Hanh-vi_Vai-tro.png">
   <figcaption>Hình 1: Vai trò</figcaption>
 </figure>
+
 <figure>
   <img src="images/2.Hanh-vi_Hinh-thuc-dat-san.png">
   <figcaption>Hình 2: Cách đặt sân</figcaption>
@@ -30,6 +31,7 @@ Khảo sát gồm **166 mẫu hợp lệ**, tập trung vào hành vi đặt sâ
   <img src="images/2.Hanh-vi_Hinh-thuc-dat-san.png">
   <figcaption>Hình 3: Thời điểm đặt sân</figcaption>
 </figure>
+
    Đa số người dùng **đặt sân trong khoảng 3–7 ngày trước trận**. Điều này thể hiện nhu cầu dự báo lịch và khả năng điều chỉnh linh hoạt, là cơ hội để app cung cấp tính năng **"xem lịch trống theo thời gian thực"** hoặc **"đổi/hủy nhanh"**.
 
 #### III. Khó khăn và trải nghiệm hiện tại
@@ -39,10 +41,12 @@ Khảo sát gồm **166 mẫu hợp lệ**, tập trung vào hành vi đặt sâ
   <img src="images/3.Kho-khan_pareto.png">
   <figcaption>Hình 4: Tỷ trọng và mức ảnh hưởng của các khó khăn trong đặt sân</figcaption>
 </figure>
+
 <figure>
   <img src="images/3.Kho-khan_khong-hai-long.png">
   <figcaption>Hình 5: Trải nghiệm không hài lòng khi đặt </figcaption>
 </figure>
+
    Các vấn đề thường gặp gồm:
 
    * **Giá sân không minh bạch hoặc thay đổi theo khung giờ.**
@@ -58,10 +62,12 @@ Khảo sát gồm **166 mẫu hợp lệ**, tập trung vào hành vi đặt sâ
   <img src="images/4.Tinh-nang_Do-quan-trong.png">
   <figcaption>Hình 6: Điểm quan trọng của từng tính năng</figcaption>
 </figure>
+
 <figure>
   <img src="images/4.Tinh-nang_Do-quan-trong-by-fea.png">
   <figcaption>Hình 7: Thứ tự quan trọng của các tính năng</figcaption>
 </figure>
+
 <figure>
   <img src="images/4.Tinh-nang_mong-muon.png">
   <figcaption>Hình 8: Tính năng mong muốn có trong ứng dụng đặt sân</figcaption>
@@ -94,6 +100,7 @@ Các tính năng khuyến khích như **ưu đãi**, **nhắc lịch**, hay **ch
   <img src="images/5.Cau-hoi-mo_word-count.png">
   <figcaption>Hình 8: Biểu đồ word count đối với các câu hỏi mở</figcaption>
 </figure>
+
 1. **Tính năng mong muốn (Câu 10):**
    Người dùng nhấn mạnh các yếu tố: **"đổi/hủy dễ dàng"**, **"chia sẻ lịch cho team"**, **"hiển thị tiện ích sân (ánh sáng, bãi xe)"** và **"xem lịch trống theo thời gian thực"**.
 
@@ -108,6 +115,7 @@ Các tính năng khuyến khích như **ưu đãi**, **nhắc lịch**, hay **ch
   <img src="images/6.Muc-do-san-sang.png">
   <figcaption>Hình 9: Mức độ sẵn sàng sử dụng ứng dụng</figcaption>
 </figure>
+
 Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn sàng từ 4–5/5**, cho thấy thái độ tích cực đối với việc chuyển đổi sang nền tảng số. Tuy nhiên, nhóm còn lại tỏ ra e ngại về độ tin cậy và quy trình thanh toán — đây là rào cản cần truyền thông mạnh mẽ.
 
 #### VII. Đánh giá giả định ban đầu
