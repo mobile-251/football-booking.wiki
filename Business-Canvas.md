@@ -55,3 +55,6 @@
 - Subscription tiers for venue analytics, promotional placement, and premium support.
 - Sponsored listings from equipment brands, beverage partners, and event organisers.
 - Service fees for add ons such as referees, coaching clinics, and equipment rentals.
+
+### **BUSINESS CANVAS (Table)**
+<img alt="Image" src="https://github.com/user-attachments/assets/010d18ea-7e51-4331-9718-c2d432f46f13" />
