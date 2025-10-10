@@ -14,12 +14,12 @@ Khảo sát gồm **166 mẫu hợp lệ**, tập trung vào hành vi đặt sâ
 
 2. **Vai trò và cách đặt sân:**
 <p align="center">
-  <img src="images/2.Hanh-vi_Vai-tro.png"><br>
+  <img src="images/2.Hanh-vi_Vai-tro.png"><br><br>
   <em>Hình 1: Vai trò</em>
 </p>
 
 <p align="center">
-  <img src="images/2.Hanh-vi_Hinh-thuc-dat-san.png">
+  <img src="images/2.Hanh-vi_Hinh-thuc-dat-san.png"><br>
   <em>Hình 2: Cách đặt sân</em>
 </p>
 
@@ -28,7 +28,7 @@ Khảo sát gồm **166 mẫu hợp lệ**, tập trung vào hành vi đặt sâ
 
 3. **Thời điểm đặt sân:**
 <p align="center">
-  <img src="images/2.Hanh-vi_Hinh-thuc-dat-san.png">
+  <img src="images/2.Hanh-vi_Hinh-thuc-dat-san.png"><br>
   <em>Hình 3: Thời điểm đặt sân</em>
 </p>
 
@@ -38,12 +38,12 @@ Khảo sát gồm **166 mẫu hợp lệ**, tập trung vào hành vi đặt sâ
 
 1. **Khó khăn chính:**
 <p align="center">
-  <img src="images/3.Kho-khan_pareto.png">
+  <img src="images/3.Kho-khan_pareto.png"><br><br>
   <em>Hình 4: Tỷ trọng và mức ảnh hưởng của các khó khăn trong đặt sân</em>
 </p>
 
 <p align="center">
-  <img src="images/3.Kho-khan_khong-hai-long.png">
+  <img src="images/3.Kho-khan_khong-hai-long.png"><br>
   <em>Hình 5: Trải nghiệm không hài lòng khi đặt </em>
 </p>
 
@@ -59,17 +59,17 @@ Khảo sát gồm **166 mẫu hợp lệ**, tập trung vào hành vi đặt sâ
 
 #### IV. Mức độ quan trọng của các tính năng
 <p align="center">
-  <img src="images/4.Tinh-nang_Do-quan-trong.png">
+  <img src="images/4.Tinh-nang_Do-quan-trong.png"><br>
   <em>Hình 6: Điểm quan trọng của từng tính năng</em>
 </p>
 
 <p align="center">
-  <img src="images/4.Tinh-nang_Do-quan-trong-by-fea.png">
+  <img src="images/4.Tinh-nang_Do-quan-trong-by-fea.png"><br>
   <em>Hình 7: Thứ tự quan trọng của các tính năng</em>
 </p>
 
 <p align="center">
-  <img src="images/4.Tinh-nang_mong-muon.png">
+  <img src="images/4.Tinh-nang_mong-muon.png"><br>
   <em>Hình 8: Tính năng mong muốn có trong ứng dụng đặt sân</em>
 </p>
 
@@ -97,7 +97,7 @@ Các tính năng khuyến khích như **ưu đãi**, **nhắc lịch**, hay **ch
 
 #### V. Kỳ vọng và nhu cầu mở rộng
 <p align="center">
-  <img src="images/5.Cau-hoi-mo_word-count.png">
+  <img src="images/5.Cau-hoi-mo_word-count.png"><br>
   <em>Hình 8: Biểu đồ word count đối với các câu hỏi mở</em>
 </p>
 
@@ -112,7 +112,7 @@ Các tính năng khuyến khích như **ưu đãi**, **nhắc lịch**, hay **ch
 
 #### VI. Mức độ sẵn sàng sử dụng ứng dụng
 <p align="center">
-  <img src="images/6.Muc-do-san-sang.png">
+  <img src="images/6.Muc-do-san-sang.png"><br>
   <em>Hình 9: Mức độ sẵn sàng sử dụng ứng dụng</em>
 </p>
 
