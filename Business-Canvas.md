@@ -12,7 +12,7 @@
 
 ## 2. Giải pháp (Solution)
 - Ứng dụng di động đặt sân bóng kết nối người chơi và chủ sân, hiển thị tình trạng sân trống theo thời gian thực.  
-- Cho phép đặt sân tức thì, xác nhận ngay, thanh toán an toàn qua thẻ hoặc ví điện tử.  
+- Cho phép đặt sân tức thì, xác nhận ngay, thanh toán an toàn với chủ sân qua chuyển khoản trực tiếp hoặc tiền mặt.  
 - Cung cấp bảng điều khiển (dashboard) cho chủ sân, hỗ trợ quản lý lịch, khuyến mãi và thay đổi linh hoạt.  
 
 ## 3. Giá trị cốt lõi (Value)
