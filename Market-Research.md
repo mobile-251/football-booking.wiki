@@ -150,7 +150,7 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
 | 6 | Sporta | 1 | Thấp | Phù hợp với việc quản lý đội bóng và kết nối người chơi hơn là đặt sân. |
 
 # Danh sách hình ảnh minh chứng sử dụng app/web.
-<br>• Ảnh minh chứng sử dụng Alobo
+<br>• **Ảnh minh chứng sử dụng mobile app Alobo.**
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/6334f604-5ada-4005-a61c-75d22ae356c1" alt="Ảnh minh chứng Alobo"><br>
@@ -187,128 +187,151 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
   <em>Hình 16. Tìm đối thủ theo môn thể thao, ngày, giờ, khu vực, khoảng cách,... .</em>
 </p>
 
-<br>• Ảnh minh chứng sử dụng HiSport
+<br>• **Ảnh minh chứng sử dụng mobile app HiSport.**
+![z7103463697495_72f60498ddd79fcd6a3b97862f7a0b51]()
+![z7103463706686_93fa6dcf7815e1a53ec67872acb42470](https://github.com/user-attachments/assets/7d9d73e0-9b37-4dbe-b38c-f62b4020c597)
+![z7103463716222_13ca68d6e4a8e724b7321dddd556e3d8]()
+![z7103463725807_754e7338f4549990aa15ca31ff8022bc]()
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c7ff499e-ee44-43fb-9358-d2a8643797c4" alt="Ảnh minh chứng HiSport"><br>
+  <em>Hình 17. Giao diện mobile app HiSport.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7d9d73e0-9b37-4dbe-b38c-f62b4020c597" alt="Ảnh minh chứng HiSport"><br>
+  <em>Hình 18. Tìm kiếm sân bóng theo tên.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/48629e56-4911-4507-b60c-14e10f6b8a9b" alt="Ảnh minh chứng HiSport"><br>
+  <em>Hình 19. Xem chi tiết sân bóng.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/012eada4-3699-42f4-a514-0dd63debddd8" alt="Ảnh minh chứng HiSport"><br>
+  <em>Hình 20. Chọn ngày, giờ, loại sân(sân 5, sân 7,...), vị trí sân(sân 1, sân 2,...) và tiến hành đặt sân.</em>
+</p>
 
 <br>• Ảnh minh chứng sử dụng Thế giới thể thao
 <p align="center">
   <img src="https://github.com/user-attachments/assets/6f24554e-00d2-46a0-8b97-406ab81ddfa9" alt="Ảnh minh chứng Thế Giới Thể Thao"><br>
-  <em>Hình 10. Giao diện web Thế Giới Thể Thao.</em>
+  <em>Hình 21. Giao diện web Thế Giới Thể Thao.</em>
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3a6040be-6f23-4d0c-96d3-b470c44f625a" alt="Ảnh minh chứng Thế Giới Thể Thao"><br>
-  <em>Hình 11. Tính năng tìm sân bóng theo tên.</em>
+  <em>Hình 22. Tính năng tìm sân bóng theo tên.</em>
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ef197b3a-2c78-4def-a932-b368c07077e1" alt="Ảnh minh chứng Thế Giới Thể Thao"><br>
-  <em><strong>Hình 12.</strong> Tính năng tìm kiếm sân bóng theo vị trí.</em><br>
+  <em><strong>Hình 23.</strong> Tính năng tìm kiếm sân bóng theo vị trí.</em><br>
   <small><em>Ghi chú: Chưa thực hiện sáp nhập tỉnh thành.</em></small>
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/54748d9e-5874-4515-b4d4-1f1331a76411" alt="Ảnh minh chứng Thế Giới Thể Thao"><br>
-  <em><strong>Hình 13.</strong> Tính năng tìm sân bóng theo giá tiền.</em><br>
+  <em><strong>Hình 24.</strong> Tính năng tìm sân bóng theo giá tiền.</em><br>
   <small><em>Ghi chú: Chỉ cho tìm theo các sân với giá tiền &gt; 500 trong khi các sân phần lớn có giá từ 300 - 400.</em></small>
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/77bf99a1-d16f-447d-a6c9-ae4857003027" alt="Ảnh minh chứng Thế Giới Thể Thao"><br>
-  <em>Hình 14. Đặt sân bóng theo yêu cầu hoặc theo các khung giờ cố định.</em>
+  <em>Hình 25. Đặt sân bóng theo yêu cầu hoặc theo các khung giờ cố định.</em>
 </p>
 
 <br>• Ảnh minh chứng sử dụng Đặt Sân 247(Web)
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/376fb4d4-bae3-443d-a321-54af6cbe7f49" alt="Ảnh minh chứng Đặt sân 247"><br>
-  <em>Hình 11. Giao diện Web Đặt sân 247.</em>
+  <em>Hình 26. Giao diện Web Đặt sân 247.</em>
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/c6b82113-2354-41ce-887c-a2d14b50fef1" alt="Ảnh minh chứng Đặt sân 247"><br>
-  <em>Hình 11. Tính năng tìm sân bóng theo tên.</em>
+  <em>Hình 27. Tính năng tìm sân bóng theo tên.</em>
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/dbcf9bd5-85bc-44a1-9cfb-580610635fb7" alt="Ảnh minh chứng Đặt sân 247"><br>
-  <em>Hình 11. Tính năng tìm sân bóng theo tên(Result).</em>
+  <em>Hình 28. Tính năng tìm sân bóng theo tên(Result).</em>
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/99b71547-4741-4e18-8979-dca1c7c8e2ea" alt="Ảnh minh chứng Đặt sân 247"><br>
-  <em><strong>Hình 12. Tính năng tìm kiếm sân bóng theo vị trí. </strong> </em><br>
+  <em><strong>Hình 29. Tính năng tìm kiếm sân bóng theo vị trí. </strong> </em><br>
   <small><em>Ghi chú: Tính năng tìm kiếm sân bóng theo vị trí bị lỗi. </em></small>
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/640b7066-8b36-4ab7-becf-ca088252c36f" alt="Ảnh minh chứng Đặt sân 247"><br>
-  <em>Hình 11. Xem chi tiết sân bóng.</em>
+  <em>Hình 30. Xem chi tiết sân bóng.</em>
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/1258bc48-8e64-4b06-87ea-60fcc9fd0f1c" alt="Ảnh minh chứng Đặt sân 247"><br>
-  <em>Hình 11. Chọn khung giờ và đặt sân.</em>
+  <em>Hình 31. Chọn khung giờ và đặt sân.</em>
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/26e7fed4-1ab5-4c60-ad5f-191ad7bd5d48" alt="Ảnh minh chứng Đặt sân 247"><br>
-  <em>Hình 11. Nhập thông tin và thanh toán.</em>
+  <em>Hình 32. Nhập thông tin và thanh toán.</em>
 </p>
-
 
 <br>• Ảnh minh chứng sử dụng Đặt Sân 247(App)
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/a9eaed91-56da-4926-a178-b02cd485d9b9" alt="Ảnh minh chứng Đặt sân 247"><br>
-  <em>Hình 11. Giao diện Web Đặt sân 247.</em>
+  <em>Hình 33. Giao diện Web Đặt sân 247.</em>
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/f10dccaf-3a23-44db-a474-0aadcfd81f46" alt="Ảnh minh chứng Đặt sân 247"><br>
-  <em>Hình 11. Tính năng tìm sân bóng theo tên.</em>
+  <em>Hình 34. Tính năng tìm sân bóng theo tên.</em>
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/f083e370-afea-440f-b881-feaa3214f38e" alt="Ảnh minh chứng Đặt sân 247"><br>
-  <em><strong>Hình 12. Tính năng tìm kiếm sân bóng theo vị trí. </strong> </em><br>
+  <em><strong>Hình 35. Tính năng tìm kiếm sân bóng theo vị trí. </strong> </em><br>
   <small><em>Ghi chú: Chỉ cho phép tìm theo tọa độ trực tiếp trên bản đồ. </em></small>
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ab4f4528-277b-4b9f-ae96-f4d37339e126" alt="Ảnh minh chứng Đặt sân 247"><br>
-  <em>Hình 11. Xem chi tiết sân bóng.</em>
+  <em>Hình 36. Xem chi tiết sân bóng.</em>
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/af46c0b4-6ed5-448c-95bd-125d92337d99" alt="Ảnh minh chứng Đặt sân 247"><br>
-  <em>Hình 11. Chọn khung giờ và đặt sân.</em>
+  <em>Hình 37. Chọn khung giờ và đặt sân.</em>
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3c45f992-c8f9-4f1b-9d89-4f39b0e32816" alt="Ảnh minh chứng Đặt sân 247"><br>
-  <em>Hình 11. Nhập thông tin và thanh toán.</em>
+  <em>Hình 38. Nhập thông tin và thanh toán.</em>
 </p>
 
 <br>• Ảnh minh chứng sử dụng Sân Bóng Totti
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/71898987-3036-4aeb-b774-f3eda4698cb7" alt="Ảnh minh chứng Sân bóng Totti"><br>
-  <em>Hình 11. Giao diện Web Sân bóng Totti.</em>
+  <em>Hình 39. Giao diện Web Sân bóng Totti.</em>
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/e3ad9d3f-a816-412d-8126-aaf882d72eaa" alt="Ảnh minh chứng Sân bóng Totti"><br>
-  <em>Hình 11. Xem lịch trống.</em>
+  <em>Hình 40. Xem lịch trống.</em>
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/be7559ee-fc0d-4fc4-8025-d3e84c4f6f62" alt="Ảnh minh chứng Sân bóng Totti"><br>
-  <em>Hình 11. Điền thông tin và giờ đặt sân. </em>
+  <em>Hình 41. Điền thông tin và giờ đặt sân. </em>
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/2e27b65e-c489-4a09-8403-3833f378c829" alt="Ảnh minh chứng Sân bóng Totti"><br>
-  <em>Hình 11. Kiểm tra và tiến hành đặt sân nếu thời gian hợp lệ. </em> <br>
+  <em>Hình 42. Kiểm tra và tiến hành đặt sân nếu thời gian hợp lệ. </em> <br>
   <small><em>Ghi chú: Trải nghiệm khá tệ, không xác thực SĐT, không tự lọc thời gian đã qua trong ngày. </em></small>
 </p>
 
