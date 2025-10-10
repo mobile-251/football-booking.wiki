@@ -333,6 +333,30 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
 
 <br>• **Ảnh minh chứng sử dụng mobile app Sporta.**
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ae12197b-3b1a-42fd-acaf-31a46e2e6c2c" alt="Ảnh minh chứng Sporta"><br>
+  <em>Hình 43. Giao diện mobile app Sporta, xem các bài đăng(chia sẻ về bóng đá, tìm đối thủ,...) </em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/113f17ef-8837-4061-bd96-0cc28d12af67" alt="Ảnh minh chứng Sporta"><br>
+  <em>Hình 44. Thống kê các người chơi, câu lạc bộ trong khu vực và các trận đấu. </em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/af9536e3-ab41-4f05-8bd2-33d4ada7c406" alt="Ảnh minh chứng Sporta"><br>
+  <em>Hình 45. Các chức năng như tạo trận đấu, tìm sân bóng, chia sẻ thông tin sân, tạo câu lạc bộ, đăng bài viết, ... </em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/59f6f23d-3760-4b2f-a920-2098c869644f" alt="Ảnh minh chứng Sporta"><br>
+  <em>Hình 46. Mời người chơi để cùng tham gia tranh tài. </em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/636120f3-e245-4eb2-863c-fa29464992d4" alt="Ảnh minh chứng Sporta"><br>
+  <em>Hình 47. Thông kê số trận thắng/hòa/thua, thống kê về mặt thể lực, để đánh giá xem đội bóng mạnh/trung bình/yếu. </em>
+</p>
 
 # 🧩 Insights
 ## ⚽ Insight 1 — Góc nhìn người chơi
