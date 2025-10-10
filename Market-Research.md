@@ -212,7 +212,7 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/99b71547-4741-4e18-8979-dca1c7c8e2ea" alt="Ảnh minh chứng Đặt sân 247"><br>
-  <em><strong>Hình 12.</strong> </em><br>
+  <em><strong>Hình 12. Tính năng tìm kiếm sân bóng theo vị trí. </strong> </em><br>
   <small><em>Ghi chú: Tính năng tìm kiếm sân bóng theo vị trí bị lỗi. </em></small>
 </p>
 
@@ -233,6 +233,37 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
 
 
 <br>• Ảnh minh chứng sử dụng Đặt Sân 247(App)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a9eaed91-56da-4926-a178-b02cd485d9b9" alt="Ảnh minh chứng Đặt sân 247"><br>
+  <em>Hình 11. Giao diện Web Đặt sân 247.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f10dccaf-3a23-44db-a474-0aadcfd81f46" alt="Ảnh minh chứng Đặt sân 247"><br>
+  <em>Hình 11. Tính năng tìm sân bóng theo tên.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f083e370-afea-440f-b881-feaa3214f38e" alt="Ảnh minh chứng Đặt sân 247"><br>
+  <em><strong>Hình 12. Tính năng tìm kiếm sân bóng theo vị trí. </strong> </em><br>
+  <small><em>Ghi chú: Chỉ cho phép tìm theo .... </em></small>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ab4f4528-277b-4b9f-ae96-f4d37339e126" alt="Ảnh minh chứng Đặt sân 247"><br>
+  <em>Hình 11. Xem chi tiết sân bóng.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/af46c0b4-6ed5-448c-95bd-125d92337d99" alt="Ảnh minh chứng Đặt sân 247"><br>
+  <em>Hình 11. Chọn khung giờ và đặt sân.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3c45f992-c8f9-4f1b-9d89-4f39b0e32816" alt="Ảnh minh chứng Đặt sân 247"><br>
+  <em>Hình 11. Nhập thông tin và thanh toán.</em>
+</p>
 
 <br>• Ảnh minh chứng sử dụng Sân Bóng Totti
 
