@@ -154,7 +154,7 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/6334f604-5ada-4005-a61c-75d22ae356c1" alt="Ảnh minh chứng Alobo"><br>
-  <em>Hình 11. Giao diện mobile app Alobo .</em>
+  <em>Hình 10. Giao diện mobile app Alobo .</em>
 </p>
 
 <p align="center">
@@ -164,22 +164,27 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ce1124ef-af6a-47b8-a7f2-6abfe3e56840" alt="Ảnh minh chứng Alobo"><br>
-  <em>Hình 11. Chi tiết sân bóng.</em>
+  <em>Hình 12. Chi tiết sân bóng.</em>
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/dc78ee8f-13eb-4aae-a938-867be48fbfe1" alt="Ảnh minh chứng Alobo"><br>
-  <em>Hình 11. Xem thời gian trống và chọn thời gian thích hợp.</em>
+  <em>Hình 13. Xem thời gian trống và chọn thời gian thích hợp.</em>
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/88cd7a9c-4d29-49a0-a723-8d5ae4552a1b" alt="Ảnh minh chứng Alobo"><br>
-  <em>Hình 11. Nhập thông tin và thanh toán.</em>
+  <em>Hình 14. Nhập thông tin và thanh toán.</em>
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/3a6040be-6f23-4d0c-96d3-b470c44f625a" alt="Ảnh minh chứng Alobo"><br>
-  <em>Hình 11. Tính năng tìm sân bóng theo tên.</em>
+  <img src="https://github.com/user-attachments/assets/85d6b22c-7c24-41b7-9070-36db5ab7592f" alt="Ảnh minh chứng Alobo"><br>
+  <em>Hình 15. Tìm sân còn trống theo môn thể thao, ngày, giờ, khu vực, khoảng cách,... .</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/78a0ac88-21a6-4cb8-b27d-5eb1c749bfc5" alt="Ảnh minh chứng Alobo"><br>
+  <em>Hình 16. Tìm đối thủ theo môn thể thao, ngày, giờ, khu vực, khoảng cách,... .</em>
 </p>
 
 <br>• Ảnh minh chứng sử dụng HiSport
