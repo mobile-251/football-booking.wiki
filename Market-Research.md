@@ -19,6 +19,15 @@
 | 5 | Sân Bóng Totti | 3 | Trung Bình | Phù hợp người chơi tại khu vực cụ thể, ít sân hơn so với các nền tảng khác. |
 | 6 | Sporta | 1 | Thấp | Phù hợp với việc quản lý đội bóng và kết nối người chơi hơn là đặt sân. |
 
+# Danh sách hình ảnh minh chứng sử dụng app/web.
+- [Ảnh minh chứng sử dụng Alobo](https://drive.google.com/drive/folders/1J-07PrOvLZr3Lmk3Sb2gOYXuEfhx0yD3?usp=sharing)
+- [Ảnh minh chứng sử dụng HiSport](https://drive.google.com/drive/folders/1RCHXtfGzDQ47_Gvs0Nd5ugFY_rAKJEAF?usp=sharing)
+- [Ảnh minh chứng sử dụng Thế Giới Thể Thao](https://drive.google.com/drive/folders/1HTBBam1Kkjs2_yY5iY1JLVrXA0xtJy2V?usp=sharing)
+- [Ảnh minh chứng sử dụng Đặt Sân 247](https://drive.google.com/drive/folders/1vaP-MlXKMc-qcHZx7fwx_z8vMdKHEEed?usp=sharing)
+- [Ảnh minh chứng sử dụng Sân Bóng Totti](https://drive.google.com/drive/folders/1ik2Llj2mjPVKuykQBlnxEVAcwDFLUexU?usp=sharing)
+- [Ảnh minh chứng sử dụng Sporta](https://drive.google.com/drive/folders/1x9ZusKL7281cEvKuguhZYjOJB3C2B6Pn?usp=sharing)
+
+
 # 🧩 Insights
 ## ⚽ Insight 1 — Góc nhìn người chơi
 
