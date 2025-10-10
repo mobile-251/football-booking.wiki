@@ -165,9 +165,10 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
 
 <br>• Ảnh minh chứng sử dụng HiSport
 <p align="center">
-  <img src="[images/2.Hanh-vi_Thoi-gian-dat-san.png](https://github.com/user-attachments/assets/6f24554e-00d2-46a0-8b97-406ab81ddfa9)"><br>
-  <em>Hình 10: Giao diện sử dụng ứng dụng Thế Giới Thể Thao.</em>
+  <img src="https://github.com/user-attachments/assets/6f24554e-00d2-46a0-8b97-406ab81ddfa9" alt="Ảnh minh chứng Thế Giới Thể Thao"><br>
+  <em>Hình 1. Giao diện sử dụng ứng dụng Thế Giới Thể Thao.</em>
 </p>
+
 
 
 <br>• Ảnh minh chứng sử dụng Đặt Sân 247
