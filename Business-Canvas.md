@@ -3,58 +3,57 @@
 > Template inspired by https://www.iteratorshq.com/blog/app-design-process-design-a-great-mobile-app
 > Add a visual canvas to `images/bmc.png` when ready: `![Business Model Canvas](images/bmc.png)`
 
-## 1. Define Your Canvas
+# Mô hình Kinh doanh – Ứng dụng Đặt Sân Bóng Đá
 
-### 1.1 Problem
-- Amateur football teams want to see real time pitch availability without calling multiple venues.
-- Team captains want price transparency and instant confirmation before committing to a match slot.
-- Venue managers want a low effort way to fill unused hours and avoid double bookings.
+## 1. Vấn đề (Problem)
+- Người chơi bóng muốn xem lịch trống sân theo thời gian thực, thay vì phải gọi điện nhiều nơi.  
+- Đội trưởng mong muốn giá thuê sân minh bạch và được xác nhận ngay trước khi đặt.  
+- Chủ sân cần giải pháp quản lý hiệu quả, giúp lấp đầy khung giờ trống và tránh trùng lịch.  
 
-### 1.2 Solution
-- Mobile marketplace app with verified football pitches and live inventory sync.
-- Instant booking confirmation module with secure card and e wallet payments.
-- Venue operations console for managing availability, special offers, and schedule changes.
+## 2. Giải pháp (Solution)
+- Ứng dụng di động đặt sân bóng kết nối người chơi và chủ sân, hiển thị tình trạng sân trống theo thời gian thực.  
+- Cho phép đặt sân tức thì, xác nhận ngay, thanh toán an toàn qua thẻ hoặc ví điện tử.  
+- Cung cấp bảng điều khiển (dashboard) cho chủ sân, hỗ trợ quản lý lịch, khuyến mãi và thay đổi linh hoạt.  
 
-### 1.3 Value
-- Rapid pitch discovery.
-- Guaranteed booking confidence.
-- Streamlined team coordination.
-- Optimised venue utilisation.
+## 3. Giá trị cốt lõi (Value)
+- Tìm và đặt sân nhanh chóng, tiện lợi.  
+- Đảm bảo lịch thi đấu và xác nhận tức thì.  
+- Tối ưu hóa doanh thu và tỷ lệ sử dụng sân.  
 
-### 1.4 Advantage
-- Local venue onboarding playbook with field quality verification media.
-- Dynamic pricing engine tailored for five a side and seven a side formats.
-- Integrated payment consolidation and automated revenue share reporting.
-- Community driven ratings highlighting match experience and facility services.
+## 4. Lợi thế cạnh tranh (Advantage)
+- Quy trình xác minh sân với hình ảnh và đánh giá chất lượng thực tế.  
+- Hệ thống định giá linh hoạt, phù hợp cho sân 5 người và 7 người.  
+- Tích hợp thanh toán và báo cáo doanh thu tự động.  
+- Cộng đồng người chơi chia sẻ và đánh giá trải nghiệm thi đấu.  
 
-### 1.5 Customer/User
-- Amateur and semi pro football teams in Ho Chi Minh City and Hanoi planning weekly matches.
-- Corporate wellness coordinators organising internal leagues or friendlies.
-- Football venue owners, school grounds, and sports complexes seeking higher utilisation.
+## 5. Khách hàng mục tiêu (Customer/User)
+- Giai đoạn đầu: triển khai và khảo sát thử nghiệm tại khu vực **phường Hố Nai**, nhằm thu thập phản hồi và tối ưu trải nghiệm người dùng.  
+- Giai đoạn sau: mở rộng ra **TP.HCM** và **Hà Nội**, hướng tới các đội bóng phong trào và bán chuyên có nhu cầu thi đấu định kỳ.  
+- Doanh nghiệp, tổ chức muốn tổ chức giải nội bộ hoặc giao hữu.  
+- Chủ sân bóng, trường học, trung tâm thể thao mong muốn tăng công năng sử dụng sân.  
 
-### 1.6 Metrics
-- Monthly active teams completing at least one booking.
-- Average booking lead time and confirmation success rate.
-- Venue retention and net revenue contribution per partner.
-- Gross merchandise value processed through the platform.
+## 6. Chỉ số đo lường (Metrics)
+- Số đội hoạt động hàng tháng có ít nhất một lượt đặt sân thành công.  
+- Thời gian trung bình từ đặt đến xác nhận và tỷ lệ xác nhận thành công.  
+- Tổng giá trị giao dịch qua nền tảng.  
 
-### 1.7 Channels
-- Paid and organic campaigns on Facebook Groups, Zalo communities, and local football forums.
-- Partnerships with sports retailers, gyms, and universities for referral booths.
-- In app referral programme rewarding captains for inviting new teams and venues.
-- Email lifecycle journeys and push notifications for booking reminders and offers.
+## 7. Kênh tiếp cận (Channels)
+- Chiến dịch quảng cáo trên Facebook, Zalo, diễn đàn bóng đá địa phương.  
+- Hợp tác với cửa hàng thể thao, phòng gym, trường đại học để giới thiệu ứng dụng.  
+- Chương trình giới thiệu trong app, thưởng cho đội trưởng khi mời đội hoặc sân mới.  
+- Email và thông báo, nhắc lịch đặt sân, giới thiệu ưu đãi.  
 
-### 1.8 Costs
-- Product development for mobile apps, availability engine, and payment integrations.
-- Onsite venue onboarding, media capture, and account management staffing.
-- Cloud hosting, monitoring, and third party service subscriptions.
-- Performance marketing, community events, and ambassador incentives.
+## 8. Cấu trúc chi phí (Costs)
+- Phát triển sản phẩm: ứng dụng mobile, hệ thống đồng bộ lịch, tích hợp thanh toán.  
+- Vận hành: đội ngũ onboarding sân, chụp ảnh, hỗ trợ chủ sân.  
+- Hạ tầng công nghệ: máy chủ cloud, dịch vụ bên thứ ba.  
+- Marketing và cộng đồng: quảng cáo, sự kiện thể thao, chương trình đại sứ.  
 
-### 1.9 Revenue
-- Commission on each confirmed booking processed through the app.
-- Subscription tiers for venue analytics, promotional placement, and premium support.
-- Sponsored listings from equipment brands, beverage partners, and event organisers.
-- Service fees for add ons such as referees, coaching clinics, and equipment rentals.
+## 9. Nguồn doanh thu (Revenue)
+- Hoa hồng theo mỗi lượt đặt sân thành công.  
+- Gói Premium cho chủ sân: phân tích dữ liệu, hiển thị ưu tiên, hỗ trợ cao cấp.  
+- Quảng cáo và tài trợ từ thương hiệu thể thao, nước uống, tổ chức giải đấu.  
+- Phí dịch vụ bổ sung: trọng tài, huấn luyện viên, thuê dụng cụ thi đấu.  
 
 ### **BUSINESS CANVAS (Table)**
 <img alt="Image" src="https://github.com/user-attachments/assets/010d18ea-7e51-4331-9718-c2d432f46f13" />
