@@ -14,7 +14,7 @@ Khảo sát gồm **166 mẫu hợp lệ**, tập trung vào hành vi đặt sâ
 
 2. **Vai trò và cách đặt sân:**
 <figure>
-  <img src="images/2.Hanh-vi_Vai-tro.png">
+  <img src="images/2.Hanh-vi_Vai-tro.png"><br>
   <figcaption>Hình 1: Vai trò</figcaption>
 </figure>
 
