@@ -1,4 +1,4 @@
-![alt](url)﻿# Nghiên cứu thị trường
+﻿# Nghiên cứu thị trường
 ## Khảo sát
 
 ### Phân tích chi tiết khảo sát người dùng
@@ -19,7 +19,7 @@ Khảo sát gồm **166 mẫu hợp lệ**, tập trung vào hành vi đặt sâ
 </figure>
 
 <figure>
-  <img src="images/2.Hanh-vi_Hinh-thuc-dat-san.png" style="display: block; margin: 0 auto;">>
+  <img src="images/2.Hanh-vi_Hinh-thuc-dat-san.png" style="display: block; margin: 0 auto;">
   <figcaption style="font-style: italic; margin-top: 4px;">Hình 2: Cách đặt sân</figcaption>
 </figure>
 
