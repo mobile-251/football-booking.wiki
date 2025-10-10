@@ -188,10 +188,6 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
 </p>
 
 <br>• **Ảnh minh chứng sử dụng mobile app HiSport.**
-![z7103463697495_72f60498ddd79fcd6a3b97862f7a0b51]()
-![z7103463706686_93fa6dcf7815e1a53ec67872acb42470](https://github.com/user-attachments/assets/7d9d73e0-9b37-4dbe-b38c-f62b4020c597)
-![z7103463716222_13ca68d6e4a8e724b7321dddd556e3d8]()
-![z7103463725807_754e7338f4549990aa15ca31ff8022bc]()
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/c7ff499e-ee44-43fb-9358-d2a8643797c4" alt="Ảnh minh chứng HiSport"><br>
@@ -213,7 +209,7 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
   <em>Hình 20. Chọn ngày, giờ, loại sân(sân 5, sân 7,...), vị trí sân(sân 1, sân 2,...) và tiến hành đặt sân.</em>
 </p>
 
-<br>• Ảnh minh chứng sử dụng Thế giới thể thao
+<br>• **Ảnh minh chứng sử dụng web app Thế giới thể thao.**
 <p align="center">
   <img src="https://github.com/user-attachments/assets/6f24554e-00d2-46a0-8b97-406ab81ddfa9" alt="Ảnh minh chứng Thế Giới Thể Thao"><br>
   <em>Hình 21. Giao diện web Thế Giới Thể Thao.</em>
@@ -241,7 +237,7 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
   <em>Hình 25. Đặt sân bóng theo yêu cầu hoặc theo các khung giờ cố định.</em>
 </p>
 
-<br>• Ảnh minh chứng sử dụng Đặt Sân 247(Web)
+<br>• **Ảnh minh chứng sử dụng web app Đặt Sân 247.**
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/376fb4d4-bae3-443d-a321-54af6cbe7f49" alt="Ảnh minh chứng Đặt sân 247"><br>
@@ -279,7 +275,7 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
   <em>Hình 32. Nhập thông tin và thanh toán.</em>
 </p>
 
-<br>• Ảnh minh chứng sử dụng Đặt Sân 247(App)
+<br>• **Ảnh minh chứng sử dụng mobile app Đặt Sân 247.**
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/a9eaed91-56da-4926-a178-b02cd485d9b9" alt="Ảnh minh chứng Đặt sân 247"><br>
@@ -312,7 +308,7 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
   <em>Hình 38. Nhập thông tin và thanh toán.</em>
 </p>
 
-<br>• Ảnh minh chứng sử dụng Sân Bóng Totti
+<br>• **Ảnh minh chứng sử dụng web app Sân Bóng Totti.**
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/71898987-3036-4aeb-b774-f3eda4698cb7" alt="Ảnh minh chứng Sân bóng Totti"><br>
@@ -335,7 +331,7 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
   <small><em>Ghi chú: Trải nghiệm khá tệ, không xác thực SĐT, không tự lọc thời gian đã qua trong ngày. </em></small>
 </p>
 
-<br>• Ảnh minh chứng sử dụng Sporta
+<br>• **Ảnh minh chứng sử dụng mobile app Sporta.**
 
 
 # 🧩 Insights
