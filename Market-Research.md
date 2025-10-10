@@ -1,4 +1,4 @@
-﻿# Nghiên cứu thị trường
+![alt](url)﻿# Nghiên cứu thị trường
 ## Khảo sát
 
 ### Phân tích chi tiết khảo sát người dùng
@@ -13,14 +13,14 @@ Khảo sát gồm **166 mẫu hợp lệ**, tập trung vào hành vi đặt sâ
    Nhóm tuổi chủ yếu nằm trong khoảng **18–30 tuổi**, tương ứng với nhóm có tần suất chơi cao (từ 2–4 lần/tuần). Đây là đối tượng năng động, có thói quen sử dụng smartphone thường xuyên — phù hợp cho ứng dụng đặt sân online.
 
 2. **Vai trò và cách đặt sân:**
-<figure>
-  <img src="images/2.Hanh-vi_Vai-tro.png"><br>
-  <figcaption>Hình 1: Vai trò</figcaption>
+<figure style="text-align: center; margin-bottom: 12px;">
+  <img src="images/2.Hanh-vi_Vai-tro.png" style="display: block; margin: 0 auto;"><br>
+  <figcaption style="font-style: italic; margin-top: 4px;">Hình 1: Vai trò</figcaption>
 </figure>
 
 <figure>
-  <img src="images/2.Hanh-vi_Hinh-thuc-dat-san.png">
-  <figcaption>Hình 2: Cách đặt sân</figcaption>
+  <img src="images/2.Hanh-vi_Hinh-thuc-dat-san.png" style="display: block; margin: 0 auto;">>
+  <figcaption style="font-style: italic; margin-top: 4px;">Hình 2: Cách đặt sân</figcaption>
 </figure>
 
    Phần lớn người tham gia đóng vai trò **"người chơi" hoặc "người đặt sân cho đội"**.
