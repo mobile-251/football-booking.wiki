@@ -250,7 +250,7 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
 <p align="center">
   <img src="https://github.com/user-attachments/assets/f083e370-afea-440f-b881-feaa3214f38e" alt="Ảnh minh chứng Đặt sân 247"><br>
   <em><strong>Hình 12. Tính năng tìm kiếm sân bóng theo vị trí. </strong> </em><br>
-  <small><em>Ghi chú: Chỉ cho phép tìm theo .... </em></small>
+  <small><em>Ghi chú: Chỉ cho phép tìm theo tọa độ trực tiếp trên bản đồ. </em></small>
 </p>
 
 <p align="center">
