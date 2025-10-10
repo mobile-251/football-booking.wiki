@@ -164,11 +164,17 @@ Khoảng **trên 70% người được hỏi** đánh giá **mức độ sẵn s
 <br>• Ảnh minh chứng sử dụng Alobo
 
 <br>• Ảnh minh chứng sử dụng HiSport
+
+<br>• Ảnh minh chứng sử dụng Thế giới thể thao
 <p align="center">
   <img src="https://github.com/user-attachments/assets/6f24554e-00d2-46a0-8b97-406ab81ddfa9" alt="Ảnh minh chứng Thế Giới Thể Thao"><br>
-  <em>Hình 1. Giao diện sử dụng ứng dụng Thế Giới Thể Thao.</em>
+  <em>Hình 10. Giao diện sử dụng ứng dụng Thế Giới Thể Thao.</em>
 </p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3a6040be-6f23-4d0c-96d3-b470c44f625a" alt="Ảnh minh chứng Thế Giới Thể Thao"><br>
+  <em>Hình 11. Tính năng tìm sân bóng theo tên.</em>
+</p>
 
 
 <br>• Ảnh minh chứng sử dụng Đặt Sân 247
